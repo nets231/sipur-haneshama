@@ -6,11 +6,14 @@
     <title>סיפור הנשמה שלי | מפות נשמה ומזכרות נומרולוגיות מותאמות אישית</title>
     <meta name="description" content="מפת נשמה נומרולוגית אישית ומעוצבת לתינוקות, ילדים ומבוגרים מאת נטע שוורצברג. כולל ניתוח ערך השם, שביל גורל, מצפן להורים והשנה האישית – קובץ PDF מעוצב תוך עד 2 ימי עסקים.">
     <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/webp" href="sipur-haneshama-sheli-logo.webp">
+    <link rel="apple-touch-icon" href="sipur-haneshama-sheli-logo.webp">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="he_IL">
     <meta property="og:site_name" content="סיפור הנשמה שלי">
     <meta property="og:title" content="סיפור הנשמה שלי | מפה נומרולוגית אישית ומעוצבת">
     <meta property="og:description" content="מזכרת נומרולוגית מרגשת ומעוצבת מאפס לפי שם ותאריך לידה – לתינוקות, ילדים ומבוגרים.">
+    <meta property="og:image" content="https://sipur-haneshama.com/mapat-neshama-pink.webp">
 
     <!-- Structured Data (Schema.org JSON-LD): Brand, Product (119 ILS) & FAQPage for Google Rich Results -->
     <script type="application/ld+json">
@@ -39,7 +42,7 @@
           "@id": "#product-mapat-neshama",
           "name": "קוד הנשמה – מפת נשמה דיגיטלית אישית",
           "description": "מפה נומרולוגית דיגיטלית מעוצבת (5–6 עמודים) הכוללת תעודת זהות אנרגטית, ערך השם, שביל גורל, מצפן מעשי להורים (לילדים) או ניתוח השנה האישית וטיפים לצמיחה (למבוגרים).",
-          "image": "mapat-neshama.webp",
+          "image": "https://sipur-haneshama.com/mapat-neshama-pink.webp",
           "brand": {
             "@type": "Brand",
             "name": "סיפור הנשמה שלי"
@@ -121,48 +124,21 @@
                         serif: ['Frank Ruhl Libre', 'serif'],
                     },
                     colors: {
-                        cream: '#FCF9F4',
-                        creamDark: '#F5EFE3',
-                        sand: '#E8DEC8',
-                        kraft: '#CCA97E',
-                        espresso: '#1E2420',
-                        espressoLight: '#4D5750',
-                        gold: '#C89B3C',
-                        sun: '#ECCB78',
-                        sage: '#729B7B',
-                        forest: '#2E6242',
-                        mint: '#DCECE0',
-                        blush: '#ECA7B8',
-                        ocean: '#3B789C',
-                        sky: '#7FB3D1',
+                        cream: '#FAF7F2',
+                        creamDark: '#F2ECE1',
+                        sand: '#E6DDD0',
+                        kraft: '#C4A682',
+                        espresso: '#222623',
+                        espressoLight: '#565E58',
+                        gold: '#B68F48',
+                        sun: '#E2C685',
+                        sage: '#6E8F76',
+                        forest: '#2B4E38',
+                        mint: '#DAE6DD',
+                        blush: '#E7BAC5',
+                        ocean: '#3B6E8C',
+                        sky: '#7FA7BE',
                     }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        html, body {
-            background-color: #FCF9F4;
-            color: #1E2420;
-            overflow-x: hidden;
-            max-width: 100%;
-        }
-        .kraft-card {
-            background-color: #CCA97E;
-        }
-        .forest-card {
-            background-color: #2E6242;
-        }
-        .blush-card {
-            background-color: #F2BCC9;
-        }
-        .sky-card {
-            background-color: #82B5D4;
-        }
-        .sage-card {
-            background-color: #729B7B;
-        }
                 }
             }
         }
@@ -175,23 +151,12 @@
             overflow-x: hidden;
             max-width: 100%;
         }
-        .kraft-card {
-            background-color: #C4A682;
-        }
-        .forest-card {
-            background-color: #2B4E38;
-        }
-        .blush-card {
-            background-color: #E7BAC5;
-        }
-        .sky-card {
-            background-color: #7FA7BE;
-        }
-        .sage-card {
-            background-color: #6E8F76;
-        }
+        .kraft-card { background-color: #C4A682; }
+        .forest-card { background-color: #2B4E38; }
+        .blush-card { background-color: #E7BAC5; }
+        .sky-card { background-color: #7FA7BE; }
+        .sage-card { background-color: #6E8F76; }
 
-        /* Impeccable Editorial Polish & Subtle Motion */
         .editorial-card {
             transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
                         box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
@@ -235,7 +200,6 @@
             width: 100%;
         }
 
-        /* Subtle Scroll-Reveal Choreography */
         .reveal-on-scroll {
             opacity: 0;
             transform: translateY(16px);
@@ -247,11 +211,7 @@
             transform: translateY(0);
         }
 
-        /* Protect compact product mockups from breaking on font-size scaling */
-        .mockup-lock,
-        .mockup-lock * {
-            font-size-adjust: none;
-        }
+        .mockup-lock, .mockup-lock * { font-size-adjust: none; }
         .mockup-lock [class*="text-[8px]"] { font-size: 8px !important; }
         .mockup-lock [class*="text-[9px]"] { font-size: 9px !important; }
         .mockup-lock [class*="text-[10px]"] { font-size: 10px !important; }
@@ -260,12 +220,9 @@
         .mockup-lock .mockup-fixed-sm { font-size: 14px !important; }
         .mockup-lock .mockup-fixed-xl { font-size: 20px !important; }
         .mockup-lock .mockup-fixed-2xl { font-size: 24px !important; }
-        .mockup-lock .mockup-fixed-4xl { font-size: 34px !important; }
 
         /* Accessibility Widget Modes */
-        html.a11y-grayscale {
-            filter: grayscale(100%) !important;
-        }
+        html.a11y-grayscale { filter: grayscale(100%) !important; }
         html.a11y-high-contrast body,
         html.a11y-high-contrast section,
         html.a11y-high-contrast header,
@@ -308,20 +265,14 @@
 
     <!-- Header Navigation -->
     <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-gold/30">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-18 sm:h-22 py-2 flex items-center justify-between gap-2">
             
-            <!-- Brand Logo & Name -->
-            <a href="#" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
-                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#FBF8F3] border border-gold/50 flex items-center justify-center overflow-hidden transition-transform group-hover:scale-105 shrink-0">
-                    <img id="header-brand-logo-img" src="sipur-haneshama-sheli-logo.webp" alt="לוגו סיפור הנשמה שלי - מפות נשמה נומרולוגיות" class="w-full h-full object-cover scale-110" onerror="if(this.src.indexOf('logo.png')===-1){this.src='logo.png';}else{this.style.display='none'; document.getElementById('header-logo-fallback').classList.remove('hidden');}">
-                    <div id="header-logo-fallback" class="w-full h-full flex items-center justify-center bg-[#F4EFE6]">
-                        <svg class="w-9 h-9" viewBox="0 0 100 100" fill="none">
-                            <circle cx="50" cy="50" r="44" stroke="#B68F48" stroke-width="1.3" stroke-opacity="0.85"/>
-                            <path d="M36 56 C35 45, 45 40, 48 31 C52 21, 68 20, 82 14 C75 24, 65 30, 54 36 C46 41, 42 48, 41 58 Z" fill="#8FB894" fill-opacity="0.72"/>
-                            <path d="M38 56 C39 45, 48 40, 52 30 C56 22, 70 20, 82 15" stroke="#537D5B" stroke-width="1.6" stroke-linecap="round"/>
-                            <text x="50" y="72" text-anchor="middle" font-family="'Frank Ruhl Libre', serif" font-weight="700" font-size="18" fill="#2B4E38">סיפור</text>
-                            <text x="50" y="85" text-anchor="middle" font-family="'Frank Ruhl Libre', serif" font-weight="700" font-size="13" fill="#2B4E38">הנשמה שלי</text>
-                        </svg>
+            <!-- Brand Logo & Name (Full uncropped logo display) -->
+            <a href="#" class="flex items-center gap-3 group shrink-0">
+                <div class="w-13 h-13 sm:w-15 sm:h-15 rounded-full bg-white border border-gold/60 shadow-xs flex items-center justify-center overflow-hidden p-1 transition-transform group-hover:scale-105 shrink-0">
+                    <img id="header-brand-logo-img" src="sipur-haneshama-sheli-logo.webp" alt="לוגו סיפור הנשמה שלי - מפות נשמה נומרולוגיות" class="w-full h-full object-contain" onerror="handleImageFallback(this, ['logo.png', 'sipur-haneshama-sheli-logo.png'], 'header-logo-fallback')">
+                    <div id="header-logo-fallback" class="hidden w-full h-full flex items-center justify-center bg-[#F4EFE6] rounded-full">
+                        <span class="font-serif text-[10px] font-bold text-forest text-center leading-tight">סיפור<br>הנשמה</span>
                     </div>
                 </div>
                 <div class="text-right">
@@ -354,7 +305,6 @@
                     </svg>
                     <span id="cart-badge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-gold text-white text-[11px] font-bold flex items-center justify-center">0</span>
                 </button>
-                <!-- Mobile Hamburger Button (3 lines) -->
                 <button type="button" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-full bg-creamDark/70 hover:bg-sand text-espresso transition-colors border border-gold/30 min-w-[40px] min-h-[40px] flex items-center justify-center" aria-label="פתיחת תפריט ניווט" title="תפריט">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
@@ -369,10 +319,13 @@
         <div class="bg-cream w-72 max-w-[82vw] h-[100dvh] shadow-xl border-l border-gold/35 p-5 flex flex-col justify-between text-right overflow-y-auto" onclick="event.stopPropagation()">
             <div class="space-y-5">
                 <div class="flex items-center justify-between border-b border-gold/30 pb-3.5">
-                    <div>
-                        <span class="font-serif text-lg font-bold text-forest block leading-none">סיפור הנשמה שלי</span>
-                    <span class="text-xs text-gold font-medium block mt-1">✦ תפריט ניווט</span>
-                </div>
+                    <div class="flex items-center gap-2.5">
+                        <img src="sipur-haneshama-sheli-logo.webp" alt="לוגו סיפור הנשמה שלי" class="w-10 h-10 rounded-full object-contain bg-white border border-gold/50 p-0.5" onerror="this.style.display='none'">
+                        <div>
+                            <span class="font-serif text-lg font-bold text-forest block leading-none">סיפור הנשמה שלי</span>
+                            <span class="text-xs text-gold font-medium block mt-1">✦ תפריט ניווט</span>
+                        </div>
+                    </div>
                     <button type="button" onclick="closeMobileMenu()" aria-label="סגירת תפריט" class="w-9 h-9 rounded-full bg-creamDark border border-gold/30 flex items-center justify-center text-espresso hover:bg-forest hover:text-white transition-colors">✕</button>
                 </div>
 
@@ -453,7 +406,7 @@
                 </div>
             </div>
 
-            <!-- Hero Visual Showcase: Digital Soul Map Centerpiece -->
+            <!-- Hero Visual Showcase: Real Uploaded Digital Map Images (Pink & Blue) -->
             <div class="lg:col-span-6">
                 <div class="relative mx-auto max-w-md sm:max-w-lg space-y-3">
                     
@@ -485,51 +438,27 @@
                         </div>
                     </div>
                     
-                    <!-- Clean Editorial Digital Soul Map Preview Card -->
+                    <!-- Preview Card Displaying Real Uploaded Digital Map Images -->
                     <div id="hero-preview-card" class="mockup-lock relative blush-card rounded-2xl p-4 sm:p-6 shadow-sm border border-gold/40 transition-all duration-300">
                         <div class="border border-gold/45 rounded-xl p-4 sm:p-5 text-center space-y-4">
                             
-                            <!-- A. Digital Soul Map Child View -->
+                            <!-- A. Digital Soul Map Real Photo View -->
                             <div id="hero-child-view" class="space-y-3.5">
                                 <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/95 border border-gold/35 text-[11px] font-medium text-espresso">
                                     <span class="text-gold">✦</span>
-                                    <span>מפת נשמה דיגיטלית מעוצבת • 5–6 עמודים</span>
+                                    <span>כך נראה עמוד השער של המפה הדיגיטלית (5–6 עמודים)</span>
                                 </div>
 
-                                <div class="relative mx-auto w-full max-w-[260px] sm:max-w-[320px] pt-2 pb-3 flex items-center justify-center">
-                                    <div id="hero-dig-back-sheet" class="absolute top-3 left-1/2 -translate-x-[56%] w-44 sm:w-52 h-56 sm:h-64 rounded-xl bg-white/95 border border-gold/30 shadow-sm p-3.5 flex flex-col justify-between text-right transform -rotate-4 transition-all duration-300 overflow-hidden">
-                                        <div>
-                                            <span id="hero-dig-back-tag" class="text-[9px] font-semibold text-[#9E4761] bg-[#FDF4F7] px-2 py-0.5 rounded-full">מצפן להורים</span>
-                                            <span class="mockup-fixed-xs font-serif text-xs font-bold text-espresso block mt-1.5">כלים לחיזוק והכוונה</span>
-                                        </div>
-                                        <div class="space-y-1.5 my-auto opacity-60">
-                                            <div class="h-1.5 w-full bg-espresso/15 rounded-full"></div>
-                                            <div class="h-1.5 w-5/6 bg-espresso/15 rounded-full"></div>
-                                            <div class="h-1.5 w-4/6 bg-espresso/15 rounded-full"></div>
-                                        </div>
-                                        <span class="text-[9px] font-semibold text-forest">מותאם אישית</span>
-                                    </div>
-
-                                    <div id="hero-dig-front-sheet" class="relative z-10 mx-auto w-44 sm:w-52 h-56 sm:h-64 rounded-xl bg-[#FDF7F9] border border-gold/50 shadow-md p-4 sm:p-5 flex flex-col justify-between text-center transform rotate-2 transition-all duration-300 overflow-hidden">
-                                        <div class="flex items-center justify-between">
-                                            <span id="hero-dig-badge" class="text-[9px] font-semibold text-[#9E4761] bg-white px-2.5 py-0.5 rounded-full">קוד הנשמה</span>
-                                            <span class="text-gold text-xs">✦</span>
-                                        </div>
-
-                                        <div class="space-y-1 my-auto">
-                                            <h3 id="hero-dig-name" class="mockup-fixed-xl font-serif text-lg sm:text-2xl font-bold text-[#8E2B50]">ירדן כהן</h3>
-                                            <p id="hero-dig-date" class="text-[11px] sm:text-xs font-medium text-[#7A5465]">21/04/2026</p>
-                                            <div class="pt-2">
-                                                <div id="hero-dig-circle" class="mockup-fixed-2xl w-10 h-10 sm:w-11 sm:h-11 mx-auto rounded-full bg-white border border-gold/45 flex items-center justify-center font-serif text-xl sm:text-2xl font-bold text-[#8E2B50]">
-                                                    8
-                                                </div>
-                                                <span class="text-[10px] font-semibold text-espresso block mt-1.5">תעודת זהות אנרגטית</span>
-                                                <span class="text-[9px] text-espressoLight block">ערך השם • שביל גורל • מצפן להורים</span>
+                                <div class="relative mx-auto w-full max-w-[260px] sm:max-w-[290px] pt-1 pb-1 flex items-center justify-center">
+                                    <div id="hero-real-doc-frame" class="w-full aspect-[3/4] rounded-xl bg-white border-2 border-gold/60 shadow-lg overflow-hidden relative">
+                                        <img id="hero-real-doc-img" src="mapat-neshama-pink.webp" alt="דוגמה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב ורוד" class="w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300" onerror="handleDigitalPreviewImgError(this, 'hero')">
+                                        <div id="hero-real-doc-fallback" class="hidden w-full h-full p-5 flex flex-col justify-between text-center bg-[#FDF7F9]">
+                                            <span class="text-xs font-bold text-[#8E2B50]">קוד הנשמה</span>
+                                            <div>
+                                                <span class="font-serif text-2xl font-bold text-[#8E2B50] block">ירדן כהן</span>
+                                                <span class="text-xs text-espressoLight block mt-1">21/04/2026</span>
                                             </div>
-                                        </div>
-
-                                        <div class="border-t border-gold/25 pt-1.5">
-                                            <span id="hero-dig-footer" class="mockup-fixed-xs font-serif text-xs font-bold text-[#8E2B50]">סיפור הנשמה שלי</span>
+                                            <span class="font-serif text-xs font-bold text-[#8E2B50]">סיפור הנשמה שלי</span>
                                         </div>
                                     </div>
                                 </div>
@@ -675,7 +604,7 @@
         </div>
     </section>
 
-    <!-- 3. Children & Adults Section ("למי מפת הנשמה מתאימה?") -->
+    <!-- 3. Children & Adults Section -->
     <section id="why" class="py-10 sm:py-14 bg-white border-b border-gold/25 reveal-on-scroll">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
             <div class="text-center max-w-2xl mx-auto mb-8">
@@ -743,27 +672,33 @@
         <!-- Tab Panels Container -->
         <div class="bg-white rounded-2xl p-5 sm:p-10 border border-gold/35 relative overflow-hidden">
             
-            <!-- 1. Digital Soul Map Showcase -->
+            <!-- 1. Digital Soul Map Showcase (Shows Both Real Uploaded Pages Side-by-Side) -->
             <div id="showcase-digital" class="catalog-panel grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-6">
-                    <div class="mockup-lock h-64 sm:h-80 rounded-xl bg-creamDark border border-gold/35 flex flex-col items-center justify-center p-6 relative overflow-hidden">
-                        <span class="absolute top-3.5 right-3.5 px-3 py-1 rounded-full bg-forest text-cream border border-gold/45 text-[11px] font-medium">
+                    <div class="rounded-xl bg-creamDark border border-gold/35 flex flex-col items-center justify-center p-5 sm:p-6 relative overflow-hidden space-y-3.5">
+                        <span class="px-3.5 py-1 rounded-full bg-forest text-cream border border-gold/45 text-[11px] font-medium">
                             זמין להזמנה מיידית <span class="text-sun">•</span> לילדים ולמבוגרים
                         </span>
-                        <div class="w-40 sm:w-48 h-48 sm:h-60 bg-white rounded-xl shadow-sm border border-gold/45 p-4 sm:p-5 flex flex-col justify-between transform -rotate-2 mt-4 sm:mt-0 overflow-hidden">
-                            <div class="flex items-center justify-between">
-                                <span class="text-[10px] font-semibold text-forest bg-creamDark px-2.5 py-0.5 rounded-full">קוד הנשמה</span>
-                                <span class="text-gold text-xs">✦</span>
+
+                        <!-- Real Uploaded Pink & Blue Digital Map Pages -->
+                        <div class="grid grid-cols-2 gap-3 sm:gap-4 w-full max-w-md pt-1">
+                            <div class="flex flex-col items-center space-y-1.5">
+                                <div class="w-full aspect-[3/4] rounded-xl bg-white border border-gold/50 shadow-sm overflow-hidden">
+                                    <img src="mapat-neshama-pink.webp" alt="דוגמה למפת נשמה דיגיטלית בעיצוב ורוד" loading="lazy" class="w-full h-full object-contain bg-[#FDF7F9]" onerror="handleDigitalPreviewImgError(this, 'pink')">
+                                </div>
+                                <span class="text-[11px] font-semibold text-[#8E2B50]">עיצוב ורוד</span>
                             </div>
-                            <div class="space-y-1 text-center py-2">
-                                <span class="mockup-fixed-4xl font-serif text-3xl sm:text-4xl font-bold text-forest block">7</span>
-                                <span class="mockup-fixed-xs text-xs font-semibold text-espresso block">תעודת זהות אנרגטית</span>
-                            </div>
-                            <div class="space-y-1.5">
-                                <div class="w-full h-1.5 bg-espresso/10 rounded-full"></div>
-                                <div class="w-2/3 h-1.5 bg-gold/45 rounded-full"></div>
+                            <div class="flex flex-col items-center space-y-1.5">
+                                <div class="w-full aspect-[3/4] rounded-xl bg-white border border-gold/50 shadow-sm overflow-hidden">
+                                    <img src="mapat-neshama-blue.webp" alt="דוגמה למפת נשמה דיגיטלית בעיצוב כחול" loading="lazy" class="w-full h-full object-contain bg-[#164A7A]" onerror="handleDigitalPreviewImgError(this, 'blue')">
+                                </div>
+                                <span class="text-[11px] font-semibold text-[#28526B]">עיצוב כחול</span>
                             </div>
                         </div>
+
+                        <span class="text-[11px] text-espressoLight bg-white px-3 py-1 rounded-full border border-sand">
+                            עמודי השער לדוגמה • למבוגרים עיצוב משתנה ואלגנטי
+                        </span>
                     </div>
                 </div>
 
@@ -803,7 +738,7 @@
                 </div>
             </div>
 
-            <!-- 2. Accordion Showcase (No Price Displayed) -->
+            <!-- 2. Accordion Showcase -->
             <div id="showcase-accordion" class="catalog-panel hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-6">
                     <div class="mockup-lock h-64 sm:h-80 rounded-xl bg-creamDark border border-gold/30 flex flex-col items-center justify-center p-6 relative overflow-hidden">
@@ -877,7 +812,7 @@
                 </div>
             </div>
 
-            <!-- 3. Premium Album Showcase (No Price Displayed) -->
+            <!-- 3. Premium Album Showcase -->
             <div id="showcase-album" class="catalog-panel hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-6">
                     <div class="mockup-lock h-64 sm:h-80 rounded-xl bg-creamDark border border-gold/30 flex flex-col items-center justify-center p-6 relative overflow-hidden">
@@ -1011,7 +946,6 @@
             <div class="editorial-card rounded-2xl bg-white border border-gold/35 p-6 sm:p-10 lg:p-12">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
                     
-                    <!-- Portrait + Name + Social Links Column -->
                     <div class="lg:col-span-5 flex flex-col items-center text-center space-y-4">
                         <div class="w-40 h-40 sm:w-48 sm:h-48 rounded-full p-1.5 bg-creamDark border-2 border-gold/60 ring-4 ring-gold/15">
                             <div class="w-full h-full rounded-full overflow-hidden bg-cream flex items-center justify-center relative">
@@ -1029,7 +963,6 @@
                             <p class="text-xs font-medium text-espressoLight">נומרולוגית ויוצרת "סיפור הנשמה שלי"</p>
                         </div>
 
-                        <!-- Instagram & Facebook Buttons -->
                         <div class="flex items-center justify-center gap-2.5 pt-1">
                             <a href="https://www.instagram.com/neta_s.numeo" target="_blank" rel="noopener noreferrer" aria-label="עקבו אחרי נטע באינסטגרם" class="editorial-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-cream hover:bg-creamDark border border-gold/45 text-xs font-semibold text-espresso hover:text-forest">
                                 <svg class="w-3.5 h-3.5 text-forest" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
@@ -1042,7 +975,6 @@
                         </div>
                     </div>
 
-                    <!-- Flowing Story Text Column -->
                     <div class="lg:col-span-7 text-center lg:text-right space-y-4">
                         <div class="space-y-1.5">
                             <span class="text-xs font-semibold tracking-widest uppercase text-gold">✦ הסיפור שלנו ✦</span>
@@ -1121,7 +1053,7 @@
         </div>
     </section>
 
-    <!-- VIDEO SHOWCASE SECTION (SEO Filename + Metadata Preload + Seamless Fallback) -->
+    <!-- VIDEO SHOWCASE SECTION -->
     <section id="story-video" class="py-10 sm:py-14 bg-creamDark border-b border-gold/25 reveal-on-scroll">
         <div class="max-w-4xl mx-auto px-4 sm:px-6">
             <div class="editorial-card rounded-2xl bg-white border border-gold/35 p-6 sm:p-10 text-center space-y-6">
@@ -1138,24 +1070,20 @@
 
                 <div class="w-full max-w-2xl mx-auto space-y-2.5">
                     <div id="story-video-wrapper" class="relative rounded-xl overflow-hidden border border-gold/45 bg-espresso aspect-video shadow-sm">
-                        <!-- Real Attached Video Player (SEO filename primary + backward-compatible fallbacks) -->
                         <video id="brand-story-video" class="w-full h-full object-cover block" playsinline controls muted loop preload="metadata">
                             <source src="sipur-haneshama-sheli-numerology-gift-video.mp4" type="video/mp4">
                             <source src="gemini_generated_video_eb6b100f.mp4" type="video/mp4">
                             <source src="soul_story_video.mp4" type="video/mp4">
                         </video>
 
-                        <!-- Seamless Cinematic Canvas Fallback (only active if browser cannot reach local MP4 in preview) -->
                         <canvas id="brand-story-fallback-canvas" class="hidden w-full h-full object-cover"></canvas>
 
-                        <!-- Sound Toggle Button for Autoplay -->
                         <button type="button" id="video-sound-toggle" onclick="toggleBrandVideoSound()" class="absolute bottom-3 right-3 z-20 px-3 py-1.5 rounded-full bg-espresso/80 hover:bg-espresso text-cream border border-gold/50 text-xs font-medium flex items-center gap-1.5 backdrop-blur-xs transition-colors">
                             <span id="video-sound-icon">🔇</span>
                             <span id="video-sound-label">הפעלת קול</span>
                         </button>
                     </div>
 
-                    <!-- Helper for Preview Environment when MP4 file is on user's device -->
                     <div id="video-preview-loader-bar" class="hidden flex-wrap items-center justify-center gap-2 text-xs text-espressoLight bg-cream rounded-lg px-3 py-2 border border-sand">
                         <span>לצפייה בקובץ הסרטון שהעלית ישירות כאן בתצוגה המקדימה:</span>
                         <label class="cursor-pointer font-semibold text-forest underline hover:text-espresso">
@@ -1231,20 +1159,15 @@
         </div>
     </section>
 
-    <!-- Footer with Social Links, Legal & Cancellation Policy -->
+    <!-- Footer with Full Uncropped Logo, Social Links & Cancellation Policy -->
     <footer class="bg-cream border-t border-gold/30 py-9 text-center sm:text-right">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
             <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <div class="flex items-center justify-center lg:justify-start gap-3 shrink-0">
-                    <div class="w-11 h-11 rounded-full bg-[#FBF8F3] border border-gold/50 flex items-center justify-center overflow-hidden shrink-0">
-                        <img id="footer-brand-logo-img" src="sipur-haneshama-sheli-logo.webp" alt="לוגו סיפור הנשמה שלי" loading="lazy" decoding="async" class="w-full h-full object-cover scale-110" onerror="if(this.src.indexOf('logo.png')===-1){this.src='logo.png';}else{this.style.display='none'; document.getElementById('footer-logo-fallback').classList.remove('hidden');}">
-                        <div id="footer-logo-fallback" class="w-full h-full flex items-center justify-center bg-[#F4EFE6]">
-                            <svg class="w-9 h-9" viewBox="0 0 100 100" fill="none">
-                                <circle cx="50" cy="50" r="44" stroke="#B68F48" stroke-width="1.3" stroke-opacity="0.85"/>
-                                <path d="M36 56 C35 45, 45 40, 48 31 C52 21, 68 20, 82 14 C75 24, 65 30, 54 36 C46 41, 42 48, 41 58 Z" fill="#8FB894" fill-opacity="0.72"/>
-                                <text x="50" y="72" text-anchor="middle" font-family="'Frank Ruhl Libre', serif" font-weight="700" font-size="18" fill="#2B4E38">סיפור</text>
-                                <text x="50" y="85" text-anchor="middle" font-family="'Frank Ruhl Libre', serif" font-weight="700" font-size="13" fill="#2B4E38">הנשמה שלי</text>
-                            </svg>
+                    <div class="w-14 h-14 rounded-full bg-white border border-gold/60 shadow-xs flex items-center justify-center overflow-hidden p-1 shrink-0">
+                        <img id="footer-brand-logo-img" src="sipur-haneshama-sheli-logo.webp" alt="לוגו סיפור הנשמה שלי" loading="lazy" decoding="async" class="w-full h-full object-contain" onerror="handleImageFallback(this, ['logo.png', 'sipur-haneshama-sheli-logo.png'], 'footer-logo-fallback')">
+                        <div id="footer-logo-fallback" class="hidden w-full h-full flex items-center justify-center bg-[#F4EFE6] rounded-full">
+                            <span class="font-serif text-[10px] font-bold text-forest text-center leading-tight">סיפור<br>הנשמה</span>
                         </div>
                     </div>
                     <div class="text-right">
@@ -1503,19 +1426,28 @@
                         <span id="acc-real-photo-label" class="text-[10px] font-medium text-espressoLight mt-1.5">עיצוב קראפט טבעי • עומד על השידה</span>
                     </div>
 
-                    <!-- B. DIGITAL SOUL MAP PREVIEW -->
-                    <div id="real-preview-digital" class="hidden w-60 h-76 rounded-xl shadow-sm p-4 flex flex-col justify-between text-center relative overflow-hidden transition-all duration-300 bg-[#FDF7F9] border border-blush/60 text-[#5A303D]">
-                        <div>
-                            <span id="dig-header" class="text-[10px] font-semibold text-[#9E4761] block">קוד הנשמה • מפת נשמה דיגיטלית</span>
-                            <h4 id="dig-live-name" class="mockup-fixed-xl font-serif text-xl font-bold mt-2">ירדן כהן</h4>
-                            <p id="dig-live-date" class="mockup-fixed-xs text-xs font-medium opacity-80 mt-0.5">21/04/2026</p>
+                    <!-- B. DIGITAL SOUL MAP REAL PHOTO + LIVE BADGE PREVIEW -->
+                    <div id="real-preview-digital" class="hidden w-full flex flex-col items-center space-y-2">
+                        <div id="dig-real-photo-wrapper" class="w-52 sm:w-56 aspect-[3/4] rounded-xl bg-white border border-gold/55 shadow-sm overflow-hidden relative">
+                            <img id="dig-real-photo-img" src="mapat-neshama-pink.webp" alt="תצוגה מקדימה של מפת הנשמה הדיגיטלית" class="w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300" onerror="handleDigitalPreviewImgError(this, 'modal')">
                         </div>
-                        <div class="my-auto space-y-1.5 px-2 py-2">
-                            <div id="dig-icon" class="w-11 h-11 mx-auto rounded-full bg-white/85 flex items-center justify-center text-lg">✨</div>
-                            <span id="dig-subtitle-main" class="mockup-fixed-xs text-xs font-semibold block">תעודת זהות אנרגטית</span>
-                            <span id="dig-subtitle-sub" class="text-[10px] opacity-85 block leading-snug">כולל ניתוח ערך השם ומצפן להורים</span>
+
+                        <!-- Adult Dynamic Design Card (shown only when Adult is selected) -->
+                        <div id="dig-adult-card-box" class="hidden w-60 h-72 rounded-xl shadow-sm p-4 flex flex-col justify-between text-center bg-cream border border-gold/60 text-espresso">
+                            <div>
+                                <span class="text-[10px] font-semibold text-forest block">קוד הנשמה למבוגרים • עיצוב משתנה</span>
+                                <h4 id="dig-live-name" class="mockup-fixed-xl font-serif text-xl font-bold mt-2">שירה לוי</h4>
+                                <p id="dig-live-date" class="mockup-fixed-xs text-xs font-medium opacity-80 mt-0.5">15/08/1990</p>
+                            </div>
+                            <div class="my-auto space-y-1.5 px-2 py-2">
+                                <div class="w-11 h-11 mx-auto rounded-full bg-white/85 flex items-center justify-center text-lg">🧭</div>
+                                <span class="mockup-fixed-xs text-xs font-semibold block">מפת נשמה & השנה האישית שלך</span>
+                                <span class="text-[10px] opacity-85 block leading-snug">כולל תובנות על השנה הנוכחית וטיפים להפוך אותה לטובה יותר ✨</span>
+                            </div>
+                            <span class="mockup-fixed-xs font-serif text-xs font-bold block">סיפור הנשמה שלי</span>
                         </div>
-                        <span class="mockup-fixed-xs font-serif text-xs font-bold block">סיפור הנשמה שלי</span>
+
+                        <span id="dig-real-photo-label" class="text-[11px] font-medium text-espressoLight">דוגמה לעיצוב הוורוד • המפה שלך תותאם אישית לשם ולתאריך</span>
                     </div>
 
                     <!-- C. PREMIUM ALBUM -->
@@ -1690,7 +1622,6 @@
                 <!-- Smart Order Bump / Upsell Box -->
                 <div id="cart-upsell-section" class="hidden mt-3.5 space-y-2.5">
                     
-                    <!-- 1. Second Map Upsell Bump (79 ILS instead of 119 ILS) -->
                     <div id="upsell-family-card" class="rounded-xl bg-white border border-gold/65 p-3.5 text-right transition-colors">
                         <label class="flex items-start gap-2.5 cursor-pointer select-none">
                             <input type="checkbox" id="upsell-family-checkbox" onchange="toggleFamilyUpsell(this.checked)" class="mt-1 w-5 h-5 accent-[#2B4E38] rounded cursor-pointer shrink-0">
@@ -1718,7 +1649,6 @@
                         </div>
                     </div>
 
-                    <!-- 2. 1:1 Personal Consultation Session Mention -->
                     <div class="rounded-xl bg-white border border-sand p-3.5 text-right flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5">
                         <div class="space-y-0.5">
                             <span class="text-xs font-semibold text-espresso block">רוצים להעמיק יחד במפה?</span>
@@ -1749,7 +1679,6 @@
                     <span id="cart-total" class="font-serif text-xl sm:text-2xl text-forest border-b border-gold/60">0 ₪</span>
                 </div>
 
-                <!-- Mandatory Terms & Conditions Checkbox -->
                 <div id="terms-consent-box" class="rounded-xl bg-white border border-sand p-3 text-right transition-colors">
                     <label class="flex items-start gap-2.5 cursor-pointer select-none">
                         <input type="checkbox" id="accept-terms-checkbox" onchange="clearTermsError()" class="mt-0.5 w-5 h-5 accent-[#2B4E38] rounded cursor-pointer shrink-0">
@@ -1790,8 +1719,8 @@
             </p>
             <div class="bg-white rounded-xl p-4 border border-sand space-y-3 text-xs">
                 <div>
-                    <label class="font-semibold text-espresso block mb-1">קישור דף סליקה (Meshulam / Grow / PayPlus / Morning):</label>
-                    <input type="url" id="payment-gateway-url-input" placeholder="https://pay.meshulam.co.il/..." class="w-full px-3 py-2 rounded-xl bg-cream border border-sand text-left dir-ltr">
+                    <label class="font-semibold text-espresso block mb-1">קישור דף סליקה (UPay / Meshulam / Grow):</label>
+                    <input type="url" id="payment-gateway-url-input" placeholder="https://app.upay.co.il/..." class="w-full px-3 py-2 rounded-xl bg-cream border border-sand text-left dir-ltr">
                 </div>
                 <input type="hidden" id="google-sheets-webhook-input">
                 <button onclick="savePaymentAndSheetsConfig()" class="w-full py-2.5 rounded-full bg-forest text-cream border border-gold/45 font-semibold hover:bg-espresso transition-colors">
@@ -1823,7 +1752,7 @@
         let currentProduct = { title: '', price: 0, type: 'digital' };
         let heroAlbumEdition = 'pink';
 
-        /* Smart SEO Image Fallback Chain (Prefers compressed SEO .webp, falls back to legacy filenames seamlessly) */
+        /* Smart SEO Image Fallback Chain */
         function handleImageFallback(imgEl, fallbacks, missingElementId) {
             const tried = Number(imgEl.dataset.fallbackIdx || 0);
             if (tried < fallbacks.length) {
@@ -1836,6 +1765,14 @@
                     if (missingEl) missingEl.classList.remove('hidden');
                 }
             }
+        }
+
+        function handleDigitalPreviewImgError(imgEl, context) {
+            const isBlue = (context === 'blue') || (imgEl.src && imgEl.src.includes('blue'));
+            const fallbacks = isBlue
+                ? ['mapat-neshama-blue.jpg', 'GEM_PHOTO_0295E68A-7A14-47AA-B8F8-097E37229ABC_L0_001_recent_photo_D4CA3F61-2511-4C19-AD45-143FF49562E1.jpg']
+                : ['mapat-neshama-pink.jpg', 'GEM_PHOTO_A30DDE21-A095-485C-A3EC-D3C7A71A4ADF_L0_001_recent_photo_388BA153-4656-426A-A0A0-F854A6B045CA.jpg'];
+            handleImageFallback(imgEl, fallbacks, context === 'hero' ? 'hero-real-doc-fallback' : null);
         }
 
         function handleAccordionImgError(imgEl) {
@@ -1981,17 +1918,6 @@
                 ctx.fillStyle = bg;
                 ctx.fillRect(0, 0, W, H);
 
-                const sun = ctx.createRadialGradient(W * 0.85, 60, 20, W * 0.85, 60, 520);
-                sun.addColorStop(0, 'rgba(255, 248, 225, 0.8)');
-                sun.addColorStop(1, 'rgba(255, 248, 225, 0)');
-                ctx.fillStyle = sun;
-                ctx.fillRect(0, 0, W, H);
-
-                ctx.fillStyle = '#DFD1BD';
-                ctx.beginPath();
-                ctx.roundRect(40, 320, W - 80, 220, 48);
-                ctx.fill();
-
                 ctx.save();
                 ctx.translate(W / 2, 275 + Math.sin(progress * Math.PI * 2) * 3);
                 ctx.fillStyle = '#1D466E';
@@ -2012,48 +1938,8 @@
                 ctx.fillStyle = '#E6C26E';
                 ctx.font = 'bold 20px "Frank Ruhl Libre", serif';
                 ctx.textAlign = 'center';
-                ctx.fillText('אלון כהן', -92, -55);
-                ctx.fillStyle = '#FFFFFF';
-                ctx.font = '13px "Heebo", sans-serif';
-                ctx.fillText('25/9/2026', -92, -32);
-                ctx.fillStyle = '#E6C26E';
-                ctx.font = 'bold 16px "Frank Ruhl Libre", serif';
-                ctx.fillText('סיפור הנשמה שלי', -92, 78);
-
-                const boxes = [
-                    { x: 132, num: '8', title: 'שביל גורל', sub: 'עוצמה ושפע' },
-                    { x: 80, num: '6', title: 'ערך השם', sub: 'משפחתיות' },
-                    { x: 28, num: '7', title: 'יום לידה', sub: 'רוחניות' }
-                ];
-                boxes.forEach(b => {
-                    ctx.fillStyle = '#EBF2F8';
-                    ctx.beginPath();
-                    ctx.roundRect(b.x, -75, 44, 120, 8);
-                    ctx.fill();
-                    ctx.fillStyle = '#28526B';
-                    ctx.font = 'bold 9px "Heebo", sans-serif';
-                    ctx.fillText(b.title, b.x + 22, -55);
-                    ctx.font = 'bold 26px "Frank Ruhl Libre", serif';
-                    ctx.fillText(b.num, b.x + 22, -10);
-                    ctx.font = '8px "Heebo", sans-serif';
-                    ctx.fillText(b.sub, b.x + 22, 24);
-                });
+                ctx.fillText('סיפור הנשמה שלי', -92, 0);
                 ctx.restore();
-
-                const subtitles = [
-                    { end: 0.35, text: '״אמא, מה זה?״' },
-                    { end: 0.72, text: '״זה סיפור הנשמה שלך, ילד שלי...״' },
-                    { end: 1.0, text: 'מזכרת אישית מרגשת שנשארת לכל החיים ✨' }
-                ];
-                const activeSub = subtitles.find(s => progress <= s.end) || subtitles[2];
-                ctx.fillStyle = 'rgba(34, 38, 35, 0.82)';
-                ctx.beginPath();
-                ctx.roundRect(W / 2 - 230, H - 64, 460, 42, 21);
-                ctx.fill();
-                ctx.fillStyle = '#FAF7F2';
-                ctx.font = '600 17px "Heebo", sans-serif';
-                ctx.textAlign = 'center';
-                ctx.fillText(activeSub.text, W / 2, H - 37);
 
                 storyFallbackAnimId = requestAnimationFrame(draw);
             }
@@ -2061,49 +1947,40 @@
             storyFallbackAnimId = requestAnimationFrame(draw);
         }
 
-        /* Digital Soul Map Hero Showcase Switcher */
+        /* Hero Digital Soul Map Switcher (Switches Real Uploaded Images mapat-neshama-pink.webp & mapat-neshama-blue.webp) */
         function setHeroAlbumEdition(edition) {
             heroAlbumEdition = edition;
 
             const btnPink = document.getElementById('hero-ed-pink');
             const btnBlue = document.getElementById('hero-ed-blue');
             const card = document.getElementById('hero-preview-card');
+            const docImg = document.getElementById('hero-real-doc-img');
+            const docFallback = document.getElementById('hero-real-doc-fallback');
 
-            const frontSheet = document.getElementById('hero-dig-front-sheet');
-            const backSheet = document.getElementById('hero-dig-back-sheet');
-            const backTag = document.getElementById('hero-dig-back-tag');
-            const badge = document.getElementById('hero-dig-badge');
-            const nameEl = document.getElementById('hero-dig-name');
-            const dateEl = document.getElementById('hero-dig-date');
-            const circleEl = document.getElementById('hero-dig-circle');
-            const footerEl = document.getElementById('hero-dig-footer');
+            if (docFallback) docFallback.classList.add('hidden');
+            if (docImg) {
+                docImg.style.display = 'block';
+                docImg.dataset.fallbackIdx = '0';
+            }
 
             if (edition === 'pink') {
                 btnPink.className = 'flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border border-[#C84B78] bg-[#FDF7F9] text-[#8E2B50] transition-all';
                 btnBlue.className = 'flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium border border-sand bg-white text-espressoLight hover:text-espresso transition-all';
                 card.className = 'mockup-lock relative blush-card rounded-2xl p-4 sm:p-6 shadow-sm border border-gold/40 transition-all duration-300';
-
-                if (frontSheet) frontSheet.className = 'relative z-10 mx-auto w-44 sm:w-52 h-56 sm:h-64 rounded-xl bg-[#FDF7F9] border border-gold/50 shadow-md p-4 sm:p-5 flex flex-col justify-between text-center transform rotate-2 transition-all duration-300 overflow-hidden';
-                if (backSheet) backSheet.className = 'absolute top-3 left-1/2 -translate-x-[56%] w-44 sm:w-52 h-56 sm:h-64 rounded-xl bg-white/95 border border-gold/30 shadow-sm p-3.5 flex flex-col justify-between text-right transform -rotate-4 transition-all duration-300 overflow-hidden';
-                if (backTag) { backTag.className = 'text-[9px] font-semibold text-[#9E4761] bg-[#FDF4F7] px-2 py-0.5 rounded-full'; }
-                if (badge) { badge.className = 'text-[9px] font-semibold text-[#9E4761] bg-white px-2.5 py-0.5 rounded-full'; }
-                if (nameEl) { nameEl.textContent = 'ירדן כהן'; nameEl.className = 'mockup-fixed-xl font-serif text-lg sm:text-2xl font-bold text-[#8E2B50]'; }
-                if (dateEl) { dateEl.textContent = '21/04/2026'; dateEl.className = 'text-[11px] sm:text-xs font-medium text-[#7A5465]'; }
-                if (circleEl) { circleEl.textContent = '8'; circleEl.className = 'mockup-fixed-2xl w-10 h-10 sm:w-11 sm:h-11 mx-auto rounded-full bg-white border border-gold/45 flex items-center justify-center font-serif text-xl sm:text-2xl font-bold text-[#8E2B50]'; }
-                if (footerEl) { footerEl.className = 'mockup-fixed-xs font-serif text-xs font-bold text-[#8E2B50]'; }
+                if (docImg) {
+                    docImg.src = 'mapat-neshama-pink.webp';
+                    docImg.alt = 'דוגמה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב ורוד';
+                    docImg.className = 'w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300';
+                }
             } else {
                 btnBlue.className = 'flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border border-[#3B6E8C] bg-[#F2F6FA] text-[#28526B] transition-all';
                 btnPink.className = 'flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium border border-sand bg-white text-espressoLight hover:text-espresso transition-all';
                 card.className = 'mockup-lock relative sky-card rounded-2xl p-4 sm:p-6 shadow-sm border border-gold/40 transition-all duration-300';
-
-                if (frontSheet) frontSheet.className = 'relative z-10 mx-auto w-44 sm:w-52 h-56 sm:h-64 rounded-xl bg-[#F2F6FA] border border-gold/50 shadow-md p-4 sm:p-5 flex flex-col justify-between text-center transform rotate-2 transition-all duration-300 overflow-hidden';
-                if (backSheet) backSheet.className = 'absolute top-3 left-1/2 -translate-x-[56%] w-44 sm:w-52 h-56 sm:h-64 rounded-xl bg-white/95 border border-gold/30 shadow-sm p-3.5 flex flex-col justify-between text-right transform -rotate-4 transition-all duration-300 overflow-hidden';
-                if (backTag) { backTag.className = 'text-[9px] font-semibold text-[#28526B] bg-[#F2F6FA] px-2 py-0.5 rounded-full'; }
-                if (badge) { badge.className = 'text-[9px] font-semibold text-[#28526B] bg-white px-2.5 py-0.5 rounded-full'; }
-                if (nameEl) { nameEl.textContent = 'אלון כהן'; nameEl.className = 'mockup-fixed-xl font-serif text-lg sm:text-2xl font-bold text-[#28526B]'; }
-                if (dateEl) { dateEl.textContent = '25/09/2026'; dateEl.className = 'text-[11px] sm:text-xs font-medium text-[#4E6D82]'; }
-                if (circleEl) { circleEl.textContent = '7'; circleEl.className = 'mockup-fixed-2xl w-10 h-10 sm:w-11 sm:h-11 mx-auto rounded-full bg-white border border-gold/45 flex items-center justify-center font-serif text-xl sm:text-2xl font-bold text-[#28526B]'; }
-                if (footerEl) { footerEl.className = 'mockup-fixed-xs font-serif text-xs font-bold text-[#28526B]'; }
+                if (docImg) {
+                    docImg.src = 'mapat-neshama-blue.webp';
+                    docImg.alt = 'דוגמה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב כחול';
+                    docImg.className = 'w-full h-full object-contain bg-[#164A7A] transition-all duration-300';
+                }
             }
         }
 
@@ -2155,13 +2032,11 @@
             }
         }
 
-        /* WhatsApp Consultation Helper */
         function openWhatsappConsult(text) {
             const url = `https://wa.me/${NETA_WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
             window.open(url, '_blank', 'noopener,noreferrer');
         }
 
-        /* SEO-Friendly Product Photo Filenames (Compressed WebP primary + automatic legacy fallback) */
         const customAccordionPhotos = {
             kraft: 'numerology-accordion-kraft.webp',
             green: 'numerology-accordion-sage-green.webp',
@@ -2226,7 +2101,7 @@
                 colors2.classList.add('hidden');
                 colors2.classList.remove('grid');
             } else if (currentProduct.type === 'digital') {
-                if (headingEl) headingEl.textContent = 'תצוגה מקדימה של מפת הנשמה:';
+                if (headingEl) headingEl.textContent = 'תצוגה מקדימה של המפה הדיגיטלית:';
                 digBox.classList.remove('hidden');
                 colors4.classList.add('hidden');
                 colors4.classList.remove('grid');
@@ -2287,13 +2162,12 @@
             } else if (currentProduct.type === 'digital') {
                 const colors2 = document.getElementById('color-options-2');
                 const colorsAdult = document.getElementById('color-options-adult');
-                const digCard = document.getElementById('real-preview-digital');
-                const digHeader = document.getElementById('dig-header');
+                const realPhotoWrap = document.getElementById('dig-real-photo-wrapper');
+                const realPhotoImg = document.getElementById('dig-real-photo-img');
+                const realPhotoLabel = document.getElementById('dig-real-photo-label');
+                const adultCardBox = document.getElementById('dig-adult-card-box');
                 const digName = document.getElementById('dig-live-name');
                 const digDate = document.getElementById('dig-live-date');
-                const digIcon = document.getElementById('dig-icon');
-                const digSubMain = document.getElementById('dig-subtitle-main');
-                const digSubSub = document.getElementById('dig-subtitle-sub');
 
                 if (isAdult) {
                     colors2.classList.add('hidden');
@@ -2301,40 +2175,34 @@
                     colorsAdult.classList.remove('hidden');
                     colorsAdult.classList.add('grid');
 
+                    if (realPhotoWrap) realPhotoWrap.classList.add('hidden');
+                    if (adultCardBox) adultCardBox.classList.remove('hidden');
                     if (digName) digName.textContent = rawName || 'שירה לוי';
                     if (digDate) digDate.textContent = rawDate ? formattedDate : '15/08/1990';
-                    if (digIcon) digIcon.textContent = '🧭';
-                    if (digSubMain) digSubMain.textContent = 'מפת נשמה & השנה האישית שלך';
-                    if (digSubSub) digSubSub.textContent = 'כולל תובנות על השנה הנוכחית וטיפים להפוך אותה לטובה יותר ✨';
-
-                    if (digCard && digHeader) {
-                        digCard.className = 'w-60 h-76 rounded-xl shadow-sm p-4 flex flex-col justify-between text-center relative overflow-hidden transition-all duration-300 bg-cream border border-gold/60 text-espresso';
-                        digHeader.className = 'text-[10px] font-semibold text-forest block';
-                        digHeader.textContent = 'קוד הנשמה למבוגרים • עיצוב משתנה';
-                    }
+                    if (realPhotoLabel) realPhotoLabel.textContent = 'עיצוב משתנה ואישי למבוגרים • כולל ניתוח השנה האישית';
                 } else {
                     colorsAdult.classList.add('hidden');
                     colorsAdult.classList.remove('grid');
                     colors2.classList.remove('hidden');
                     colors2.classList.add('grid');
 
+                    if (adultCardBox) adultCardBox.classList.add('hidden');
+                    if (realPhotoWrap) realPhotoWrap.classList.remove('hidden');
+
                     const selected2 = document.querySelector('input[name="color-theme-2"]:checked');
                     const design = selected2 ? selected2.dataset.design : 'pink';
 
-                    if (digName) digName.textContent = rawName || (design === 'blue' ? 'אלון כהן' : 'ירדן כהן');
-                    if (digDate) digDate.textContent = formattedDate;
-                    if (digIcon) digIcon.textContent = '✨';
-                    if (digSubMain) digSubMain.textContent = 'תעודת זהות אנרגטית';
-                    if (digSubSub) digSubSub.textContent = 'כולל ניתוח ערך השם ומצפן להורים';
-
-                    if (digCard && digHeader) {
-                        digHeader.textContent = 'קוד הנשמה • מפת נשמה דיגיטלית';
+                    if (realPhotoImg) {
+                        realPhotoImg.style.display = 'block';
+                        realPhotoImg.dataset.fallbackIdx = '0';
                         if (design === 'blue') {
-                            digCard.className = 'w-60 h-76 rounded-xl shadow-sm p-4 flex flex-col justify-between text-center relative overflow-hidden transition-all duration-300 bg-[#F2F6FA] border border-sky/60 text-[#28526B]';
-                            digHeader.className = 'text-[10px] font-semibold text-[#28526B] block';
+                            realPhotoImg.src = 'mapat-neshama-blue.webp';
+                            realPhotoImg.className = 'w-full h-full object-contain bg-[#164A7A] transition-all duration-300';
+                            if (realPhotoLabel) realPhotoLabel.textContent = 'דוגמה לעיצוב הכחול • המפה שלך תותאם אישית לשם ולתאריך';
                         } else {
-                            digCard.className = 'w-60 h-76 rounded-xl shadow-sm p-4 flex flex-col justify-between text-center relative overflow-hidden transition-all duration-300 bg-[#FDF7F9] border border-blush/60 text-[#5A303D]';
-                            digHeader.className = 'text-[10px] font-semibold text-[#9E4761] block';
+                            realPhotoImg.src = 'mapat-neshama-pink.webp';
+                            realPhotoImg.className = 'w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300';
+                            if (realPhotoLabel) realPhotoLabel.textContent = 'דוגמה לעיצוב הוורוד • המפה שלך תותאם אישית לשם ולתאריך';
                         }
                     }
                 }
@@ -2486,7 +2354,6 @@
             if (drawer) drawer.classList.toggle('hidden');
         }
 
-        /* Mobile Side Menu Drawer */
         function toggleMobileMenu() {
             const drawer = document.getElementById('mobile-menu-drawer');
             if (drawer) drawer.classList.toggle('hidden');
@@ -2497,7 +2364,6 @@
             if (drawer) drawer.classList.add('hidden');
         }
 
-        /* Terms & Conditions Modal and Validation */
         function openTermsModal() {
             const modal = document.getElementById('terms-modal');
             if (modal) modal.classList.remove('hidden');
@@ -2542,7 +2408,6 @@
             return false;
         }
 
-        /* Checkout & Google Sheets Integration (Only writes to Sheets AFTER confirmed payment!) */
         function getCustomerDetails() {
             return {
                 customerName: (document.getElementById('cust-name')?.value || '').trim(),
@@ -2779,7 +2644,6 @@
             if (modal) modal.classList.add('hidden');
         }
 
-        /* Subtle Editorial Scroll-Reveal Observer */
         function initEditorialScrollReveal() {
             const revealEls = document.querySelectorAll('.reveal-on-scroll');
             if (!revealEls.length) return;
