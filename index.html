@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>סיפור הנשמה שלי | מפות נשמה ומזכרות נומרולוגיות מותאמות אישית</title>
-    <meta name="description" content="מפת נשמה נומרולוגית אישית ומעוצבת לתינוקות, ילדים ומבוגרים מאת נטע שוורצברג. כולל ניתוח ערך השם, שביל גורל, מצפן להורים והשנה האישית – קובץ PDF מעוצב תוך עד 2 ימי עסקים.">
+    <meta name="description" content="מפת נשמה נומרולוגית אישית ומעוצבת לתינוקות, ילדים ומבוגרים מאת נטע שוורצברג. כולל ניתוח ערך השם, שביל גורל, מצפן להורים והשנה האישית – קובץ PDF מעוצב תוך עד 2 ימי עסקים מרגע השלמת התשלום.">
     <meta name="robots" content="index, follow">
     <link rel="icon" type="image/webp" href="sipur-haneshama-sheli-logo.webp">
     <link rel="apple-touch-icon" href="sipur-haneshama-sheli-logo.webp">
@@ -91,7 +91,7 @@
               "name": "תוך כמה זמן מקבלים את מפת הנשמה הדיגיטלית?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "כל מפה נכתבת ומעוצבת מאפס במיוחד עבורכם ונשלחת ישירות לוואטסאפ ולמייל תוך עד שני ימי עסקים מרגע ההזמנה."
+                "text": "כל מפה נכתבת ומעוצבת מאפס במיוחד עבורכם ונשלחת ישירות לוואטסאפ ולמייל תוך עד 2 ימי עסקים מרגע השלמת התשלום."
               }
             },
             {
@@ -263,21 +263,21 @@
 </head>
 <body class="antialiased selection:bg-mint selection:text-espresso">
 
-    <!-- Header Navigation -->
-    <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-gold/30">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+    <!-- Header Navigation (Fixed for 320px & 390px mobile viewports so cart & hamburger never overflow) -->
+    <header class="sticky top-0 z-40 w-full bg-cream/95 backdrop-blur-md border-b border-gold/30">
+        <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-1.5 sm:gap-2">
             
             <!-- Brand Logo & Name -->
-            <a href="#" class="flex items-center gap-3 group shrink-0">
-                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white border border-gold/60 shadow-xs flex items-center justify-center overflow-hidden p-1 transition-transform group-hover:scale-105 shrink-0">
+            <a href="#" class="flex items-center gap-2 sm:gap-3 group min-w-0 flex-1 md:flex-initial">
+                <div class="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-white border border-gold/60 shadow-xs flex items-center justify-center overflow-hidden p-1 transition-transform group-hover:scale-105 shrink-0">
                     <img id="header-brand-logo-img" src="sipur-haneshama-sheli-logo.webp" alt="לוגו סיפור הנשמה שלי - מפות נשמה נומרולוגיות" class="w-full h-full object-contain" onerror="handleImageFallback(this, ['logo.png', 'sipur-haneshama-sheli-logo.png'], 'header-logo-fallback')">
                     <div id="header-logo-fallback" class="hidden w-full h-full flex items-center justify-center bg-[#F4EFE6] rounded-full">
                         <span class="font-serif text-[10px] font-bold text-forest text-center leading-tight">סיפור<br>הנשמה</span>
                     </div>
                 </div>
-                <div class="text-right">
-                    <span class="font-serif text-lg sm:text-xl font-bold text-forest tracking-tight block leading-none">סיפור הנשמה שלי</span>
-                    <span class="text-xs text-espressoLight font-medium tracking-wide block mt-1">נומרולוגיה <span class="text-gold">•</span> הכוונה <span class="text-gold">•</span> מזכרות אישיות</span>
+                <div class="text-right min-w-0">
+                    <span class="font-serif text-base sm:text-xl font-bold text-forest tracking-tight block leading-tight truncate">סיפור הנשמה שלי</span>
+                    <span class="text-[11px] sm:text-xs text-espressoLight font-medium tracking-wide block mt-0.5 truncate">נומרולוגיה <span class="text-gold">•</span> הכוונה <span class="text-gold">•</span> מזכרות</span>
                 </div>
             </a>
 
@@ -294,18 +294,18 @@
                 <a href="#faq" class="nav-link-underline px-3.5 py-1.5 rounded-full hover:bg-creamDark/70 hover:text-forest transition-colors">שאלות נפוצות</a>
             </nav>
 
-            <!-- Actions: Order, Cart & Mobile Hamburger Menu -->
-            <div class="flex items-center gap-2 shrink-0">
-                <a href="#products" class="editorial-btn inline-flex items-center justify-center px-4 py-2 sm:px-5 rounded-full text-xs font-semibold bg-forest text-cream border border-gold/50 hover:bg-espresso whitespace-nowrap min-h-[38px]">
+            <!-- Actions: Order, Cart & Mobile Hamburger Menu (Always visible at 320px & 390px) -->
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                <a href="#products" class="editorial-btn hidden min-[360px]:inline-flex items-center justify-center px-3 sm:px-5 py-2 rounded-full text-xs font-semibold bg-forest text-cream border border-gold/50 hover:bg-espresso whitespace-nowrap min-h-[38px]">
                     להזמנה
                 </a>
-                <button onclick="toggleCart()" class="relative p-2.5 rounded-full bg-creamDark/70 hover:bg-sand text-espresso transition-colors border border-gold/30 min-w-[40px] min-h-[40px] flex items-center justify-center" aria-label="סל קניות">
+                <button type="button" onclick="toggleCart()" class="relative p-2 rounded-full bg-creamDark/80 hover:bg-sand text-espresso transition-colors border border-gold/35 w-10 h-10 flex items-center justify-center shrink-0" aria-label="סל קניות">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
                     </svg>
                     <span id="cart-badge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-gold text-white text-[11px] font-bold flex items-center justify-center">0</span>
                 </button>
-                <button type="button" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-full bg-creamDark/70 hover:bg-sand text-espresso transition-colors border border-gold/30 min-w-[40px] min-h-[40px] flex items-center justify-center" aria-label="פתיחת תפריט ניווט" title="תפריט">
+                <button type="button" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-full bg-creamDark/80 hover:bg-sand text-espresso transition-colors border border-gold/35 w-10 h-10 flex items-center justify-center shrink-0" aria-label="פתיחת תפריט ניווט" title="תפריט">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
                     </svg>
@@ -415,10 +415,10 @@
                         <div class="flex items-center justify-between gap-2 border-b border-sand/70 pb-2.5">
                             <span class="text-xs font-semibold text-espresso flex items-center gap-1.5"><span class="text-gold">✦</span> הצצה למפת הנשמה הדיגיטלית:</span>
                             <div class="inline-flex rounded-full bg-creamDark p-1 border border-sand/70">
-                                <button onclick="setHeroAudience('child')" id="aud-btn-child" class="px-3 py-1 rounded-full text-xs font-semibold bg-forest text-white transition-all">
+                                <button type="button" onclick="setHeroAudience('child')" id="aud-btn-child" class="px-3 py-1 rounded-full text-xs font-semibold bg-forest text-white transition-all">
                                     תינוק/ת או ילד/ה
                                 </button>
-                                <button onclick="setHeroAudience('adult')" id="aud-btn-adult" class="px-3 py-1 rounded-full text-xs font-medium text-espressoLight hover:text-espresso transition-all">
+                                <button type="button" onclick="setHeroAudience('adult')" id="aud-btn-adult" class="px-3 py-1 rounded-full text-xs font-medium text-espressoLight hover:text-espresso transition-all">
                                     מבוגר/ת (השנה האישית)
                                 </button>
                             </div>
@@ -428,10 +428,10 @@
                         <div id="hero-palette-wrapper" class="flex flex-wrap items-center justify-between gap-2">
                             <span class="text-xs text-espressoLight">בחירת עיצוב המפה:</span>
                             <div class="flex items-center gap-2">
-                                <button onclick="setHeroAlbumEdition('pink')" id="hero-ed-pink" class="flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border border-[#C84B78] bg-[#FDF7F9] text-[#8E2B50] transition-all">
+                                <button type="button" onclick="setHeroAlbumEdition('pink')" id="hero-ed-pink" class="flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border border-[#C84B78] bg-[#FDF7F9] text-[#8E2B50] transition-all">
                                     <span class="w-2 h-2 rounded-full bg-[#DFA3B2]"></span> עיצוב ורוד
                                 </button>
-                                <button onclick="setHeroAlbumEdition('blue')" id="hero-ed-blue" class="flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium border border-sand bg-white text-espressoLight hover:text-espresso transition-all">
+                                <button type="button" onclick="setHeroAlbumEdition('blue')" id="hero-ed-blue" class="flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium border border-sand bg-white text-espressoLight hover:text-espresso transition-all">
                                     <span class="w-2 h-2 rounded-full bg-[#3B6E8C]"></span> עיצוב כחול
                                 </button>
                             </div>
@@ -446,17 +446,17 @@
                             <div id="hero-child-view" class="space-y-3.5">
                                 <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/95 border border-gold/35 text-[11px] font-medium text-espresso">
                                     <span class="text-gold">✦</span>
-                                    <span>כך נראה עמוד השער של המפה הדיגיטלית (5–6 עמודים)</span>
+                                    <span>כך נראה עמוד השער של המפה הדיגיטלית (דוגמה להמחשה בלבד)</span>
                                 </div>
 
                                 <div class="relative mx-auto w-full max-w-[260px] sm:max-w-[290px] pt-1 pb-1 flex items-center justify-center">
                                     <div id="hero-real-doc-frame" class="w-full aspect-[3/4] rounded-xl bg-white border-2 border-gold/60 shadow-lg overflow-hidden relative">
-                                        <img id="hero-real-doc-img" src="mapat-neshama-pink.webp" alt="דוגמה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב ורוד" class="w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300" onerror="handleDigitalPreviewImgError(this, 'hero')">
+                                        <img id="hero-real-doc-img" src="mapat-neshama-pink.webp" alt="דוגמה להמחשה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב ורוד" class="w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300" onerror="handleDigitalPreviewImgError(this, 'hero')">
                                         <div id="hero-real-doc-fallback" class="hidden w-full h-full p-5 flex flex-col justify-between text-center bg-[#FDF7F9]">
-                                            <span class="text-xs font-bold text-[#8E2B50]">קוד הנשמה</span>
+                                            <span class="text-xs font-bold text-[#8E2B50]">קוד הנשמה (שם לדוגמה)</span>
                                             <div>
-                                                <span class="font-serif text-2xl font-bold text-[#8E2B50] block">ירדן כהן</span>
-                                                <span class="text-xs text-espressoLight block mt-1">21/04/2026</span>
+                                                <span class="font-serif text-2xl font-bold text-[#8E2B50] block">ירדן לוי</span>
+                                                <span class="text-xs text-espressoLight block mt-1">14/05/2025</span>
                                             </div>
                                             <span class="font-serif text-xs font-bold text-[#8E2B50]">סיפור הנשמה שלי</span>
                                         </div>
@@ -464,7 +464,8 @@
                                 </div>
 
                                 <div class="pt-1">
-                                    <button onclick="openCustomizeModal('קוד הנשמה – מפת נשמה דיגיטלית', '119 ₪', 119, 'תינוק/ת או ילד/ה')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-cream text-espresso border border-gold/40 font-semibold text-xs shadow-xs transition-colors">
+                                    <!-- Passes the currently selected heroAlbumEdition ('pink' or 'blue') directly to the order form -->
+                                    <button type="button" onclick="openCustomizeModal('קוד הנשמה – מפת נשמה דיגיטלית', '119 ₪', 119, 'תינוק/ת או ילד/ה', heroAlbumEdition)" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-cream text-espresso border border-gold/40 font-semibold text-xs shadow-xs transition-colors">
                                         <span>להתאמה אישית והזמנה (119 ₪)</span>
                                         <span>←</span>
                                     </button>
@@ -492,7 +493,7 @@
                                 </div>
 
                                 <div class="pt-1">
-                                    <button onclick="openCustomizeModal('קוד הנשמה – מפת נשמה דיגיטלית', '119 ₪', 119, 'מבוגר/ת')" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-cream hover:bg-white text-espresso border border-gold/50 font-semibold text-xs transition-colors">
+                                    <button type="button" onclick="openCustomizeModal('קוד הנשמה – מפת נשמה דיגיטלית', '119 ₪', 119, 'מבוגר/ת')" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-cream hover:bg-white text-espresso border border-gold/50 font-semibold text-xs transition-colors">
                                         <span>להזמנת מפת נשמה דיגיטלית למבוגרים ←</span>
                                     </button>
                                 </div>
@@ -655,15 +656,15 @@
 
         <!-- Product Tabs -->
         <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-2.5 sm:gap-3 mb-8 sm:mb-10">
-            <button onclick="selectCatalogProduct('digital')" id="tab-digital" class="catalog-tab w-full sm:w-auto justify-center px-5 py-3 sm:px-6 rounded-full text-xs sm:text-sm font-semibold bg-forest text-cream border border-gold/45 transition-colors flex items-center gap-2 min-h-[44px]">
+            <button type="button" onclick="selectCatalogProduct('digital')" id="tab-digital" class="catalog-tab w-full sm:w-auto justify-center px-5 py-3 sm:px-6 rounded-full text-xs sm:text-sm font-semibold bg-forest text-cream border border-gold/45 transition-colors flex items-center gap-2 min-h-[44px]">
                 <span>קוד הנשמה – מפת נשמה דיגיטלית</span>
                 <span class="text-xs bg-sun text-espresso px-2 py-0.5 rounded-full font-bold">זמין להזמנה</span>
             </button>
-            <button onclick="selectCatalogProduct('accordion')" id="tab-accordion" class="catalog-tab w-full sm:w-auto justify-center px-4 py-3 sm:px-5 rounded-full text-xs sm:text-sm font-medium bg-white text-espresso border border-sand hover:border-gold/50 hover:bg-creamDark transition-colors flex items-center gap-2 min-h-[44px]">
+            <button type="button" onclick="selectCatalogProduct('accordion')" id="tab-accordion" class="catalog-tab w-full sm:w-auto justify-center px-4 py-3 sm:px-5 rounded-full text-xs sm:text-sm font-medium bg-white text-espresso border border-sand hover:border-gold/50 hover:bg-creamDark transition-colors flex items-center gap-2 min-h-[44px]">
                 <span>אקורדיון – שביל הדרך</span>
                 <span class="text-xs bg-creamDark text-espressoLight border border-gold/30 px-2 py-0.5 rounded-full">בקרוב אצלכם</span>
             </button>
-            <button onclick="selectCatalogProduct('album')" id="tab-album" class="catalog-tab w-full sm:w-auto justify-center px-4 py-3 sm:px-5 rounded-full text-xs sm:text-sm font-medium bg-white text-espresso border border-sand hover:border-gold/50 hover:bg-creamDark transition-colors flex items-center gap-2 min-h-[44px]">
+            <button type="button" onclick="selectCatalogProduct('album')" id="tab-album" class="catalog-tab w-full sm:w-auto justify-center px-4 py-3 sm:px-5 rounded-full text-xs sm:text-sm font-medium bg-white text-espresso border border-sand hover:border-gold/50 hover:bg-creamDark transition-colors flex items-center gap-2 min-h-[44px]">
                 <span>סיפור הנשמה שלי – אלבום פרימיום</span>
                 <span class="text-xs bg-creamDark text-espressoLight border border-gold/30 px-2 py-0.5 rounded-full">בקרוב אצלכם</span>
             </button>
@@ -680,24 +681,24 @@
                             זמין להזמנה מיידית <span class="text-sun">•</span> לילדים ולמבוגרים
                         </span>
 
-                        <!-- Real Uploaded Pink & Blue Digital Map Pages -->
+                        <!-- Clickable Pink & Blue Digital Map Pages that pass color selection to modal -->
                         <div class="grid grid-cols-2 gap-3 sm:gap-4 w-full max-w-md pt-1">
-                            <div class="flex flex-col items-center space-y-1.5">
-                                <div class="w-full aspect-[3/4] rounded-xl bg-white border border-gold/50 shadow-sm overflow-hidden">
-                                    <img src="mapat-neshama-pink.webp" alt="דוגמה למפת נשמה דיגיטלית בעיצוב ורוד" loading="lazy" class="w-full h-full object-contain bg-[#FDF7F9]" onerror="handleDigitalPreviewImgError(this, 'pink')">
+                            <button type="button" onclick="openCustomizeModal('קוד הנשמה – מפת נשמה דיגיטלית', '119 ₪', 119, 'תינוק/ת או ילד/ה', 'pink')" class="group flex flex-col items-center space-y-1.5 text-center focus:outline-none">
+                                <div class="w-full aspect-[3/4] rounded-xl bg-white border border-gold/50 group-hover:border-[#C84B78] shadow-sm overflow-hidden transition-all">
+                                    <img src="mapat-neshama-pink.webp" alt="דוגמה להמחשה למפת נשמה דיגיטלית בעיצוב ורוד" loading="lazy" class="w-full h-full object-contain bg-[#FDF7F9] group-hover:scale-[1.02] transition-transform" onerror="handleDigitalPreviewImgError(this, 'pink')">
                                 </div>
-                                <span class="text-[11px] font-semibold text-[#8E2B50]">עיצוב ורוד</span>
-                            </div>
-                            <div class="flex flex-col items-center space-y-1.5">
-                                <div class="w-full aspect-[3/4] rounded-xl bg-white border border-gold/50 shadow-sm overflow-hidden">
-                                    <img src="mapat-neshama-blue.webp" alt="דוגמה למפת נשמה דיגיטלית בעיצוב כחול" loading="lazy" class="w-full h-full object-contain bg-[#164A7A]" onerror="handleDigitalPreviewImgError(this, 'blue')">
+                                <span class="text-[11px] font-semibold text-[#8E2B50] underline decoration-dotted">עיצוב ורוד (להזמנה)</span>
+                            </button>
+                            <button type="button" onclick="openCustomizeModal('קוד הנשמה – מפת נשמה דיגיטלית', '119 ₪', 119, 'תינוק/ת או ילד/ה', 'blue')" class="group flex flex-col items-center space-y-1.5 text-center focus:outline-none">
+                                <div class="w-full aspect-[3/4] rounded-xl bg-white border border-gold/50 group-hover:border-[#3B6E8C] shadow-sm overflow-hidden transition-all">
+                                    <img src="mapat-neshama-blue.webp" alt="דוגמה להמחשה למפת נשמה דיגיטלית בעיצוב כחול" loading="lazy" class="w-full h-full object-contain bg-[#164A7A] group-hover:scale-[1.02] transition-transform" onerror="handleDigitalPreviewImgError(this, 'blue')">
                                 </div>
-                                <span class="text-[11px] font-semibold text-[#28526B]">עיצוב כחול</span>
-                            </div>
+                                <span class="text-[11px] font-semibold text-[#28526B] underline decoration-dotted">עיצוב כחול (להזמנה)</span>
+                            </button>
                         </div>
 
                         <span class="text-[11px] text-espressoLight bg-white px-3 py-1 rounded-full border border-sand">
-                            עמודי השער לדוגמה • למבוגרים עיצוב משתנה ואלגנטי
+                            עמודי שער לדוגמה להמחשה בלבד • למבוגרים עיצוב משתנה ואלגנטי
                         </span>
                     </div>
                 </div>
@@ -728,10 +729,10 @@
                         <li class="flex items-start gap-2"><span class="text-gold font-bold shrink-0">✓</span><span>קובץ PDF מעוצב באיכות גבוהה לשמירה בנייד או להדפסה ומסגור</span></li>
                         <li class="flex items-start gap-2"><span class="text-gold font-bold shrink-0">✓</span><span>למבוגרים: פרק "השנה האישית שלך" – תובנות, למידה וטיפים לשנה מיטיבה</span></li>
                         <li class="flex items-start gap-2"><span class="text-gold font-bold shrink-0">✓</span><span>לילדים: פרק "מצפן מעשי להורים" עם טיפים יישומיים</span></li>
-                        <li class="flex items-start gap-2"><span class="text-gold font-bold shrink-0">✓</span><span>נכתב באופן אישי על ידי נטע ונשלח ישירות לוואטסאפ ולמייל</span></li>
+                        <li class="flex items-start gap-2"><span class="text-gold font-bold shrink-0">✓</span><span>נכתב באופן אישי על ידי נטע ונשלח ישירות לוואטסאפ ולמייל תוך עד 2 ימי עסקים מרגע השלמת התשלום</span></li>
                     </ul>
                     <div class="pt-2">
-                        <button onclick="openCustomizeModal('קוד הנשמה – מפת נשמה דיגיטלית', '119 ₪', 119)" class="editorial-btn w-full sm:w-auto px-7 py-3.5 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm">
+                        <button type="button" onclick="openCustomizeModal('קוד הנשמה – מפת נשמה דיגיטלית', '119 ₪', 119, 'תינוק/ת או ילד/ה', heroAlbumEdition)" class="editorial-btn w-full sm:w-auto px-7 py-3.5 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm">
                             להתאמה אישית והזמנת מפת הנשמה הדיגיטלית ←
                         </button>
                     </div>
@@ -802,10 +803,10 @@
                         <strong class="text-forest">בינתיים:</strong> ניתן להזמין את <strong>מפת הנשמה הדיגיטלית ("קוד הנשמה")</strong> ולקבל את כל הניתוח האישי והמעוצב ישירות אליכם.
                     </div>
                     <div class="pt-2 flex flex-col sm:flex-row gap-2.5">
-                        <button onclick="selectCatalogProduct('digital')" class="w-full sm:w-auto px-6 py-3 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm transition-colors">
+                        <button type="button" onclick="selectCatalogProduct('digital')" class="w-full sm:w-auto px-6 py-3 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm transition-colors">
                             מעבר להזמנת מפת הנשמה הדיגיטלית
                         </button>
-                        <button onclick="openWhatsappConsult('היי נטע! אשמח לקבל עדכון ברגע שאקורדיון שביל הדרך יחזור למלאי')" class="w-full sm:w-auto px-5 py-3 rounded-full bg-[#E9F5EE] hover:bg-[#DCF0E4] border border-sage/45 text-forest font-semibold text-xs sm:text-sm transition-colors">
+                        <button type="button" onclick="openWhatsappConsult('היי נטע! אשמח לקבל עדכון ברגע שאקורדיון שביל הדרך יחזור למלאי')" class="w-full sm:w-auto px-5 py-3 rounded-full bg-[#E9F5EE] hover:bg-[#DCF0E4] border border-sage/45 text-forest font-semibold text-xs sm:text-sm transition-colors">
                             עדכנו אותי כשזה מוכן 💬
                         </button>
                     </div>
@@ -866,10 +867,10 @@
                         <strong class="text-forest">בינתיים:</strong> ניתן להזמין את <strong>מפת הנשמה הדיגיטלית ("קוד הנשמה")</strong> הכוללת את הניתוח הנומרולוגי המלא ומצפן ההכוונה להורים.
                     </div>
                     <div class="pt-2 flex flex-col sm:flex-row gap-2.5">
-                        <button onclick="selectCatalogProduct('digital')" class="w-full sm:w-auto px-6 py-3 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm transition-colors">
+                        <button type="button" onclick="selectCatalogProduct('digital')" class="w-full sm:w-auto px-6 py-3 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm transition-colors">
                             מעבר להזמנת מפת הנשמה הדיגיטלית
                         </button>
-                        <button onclick="openWhatsappConsult('היי נטע! אשמח לקבל עדכון ברגע שאלבום הפרימיום יעלה להזמנות')" class="w-full sm:w-auto px-5 py-3 rounded-full bg-[#E9F5EE] hover:bg-[#DCF0E4] border border-sage/45 text-forest font-semibold text-xs sm:text-sm transition-colors">
+                        <button type="button" onclick="openWhatsappConsult('היי נטע! אשמח לקבל עדכון ברגע שאלבום הפרימיום יעלה להזמנות')" class="w-full sm:w-auto px-5 py-3 rounded-full bg-[#E9F5EE] hover:bg-[#DCF0E4] border border-sage/45 text-forest font-semibold text-xs sm:text-sm transition-colors">
                             עדכנו אותי כשזה מוכן 💬
                         </button>
                     </div>
@@ -929,7 +930,7 @@
                             <p class="text-xs sm:text-sm text-espressoLight leading-relaxed">
                                 שלחו לי הודעה ישירה ונתאם יחד את המועד הנוח ביותר למפגש אישי ומדויק עבורכם.
                             </p>
-                            <button onclick="openWhatsappConsult('היי נטע! אשמח לקבל פרטים ולתאם מפגש ניתוח נומרולוגי אישי 1:1')" class="editorial-btn w-full py-3.5 px-6 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm inline-flex items-center justify-center gap-2">
+                            <button type="button" onclick="openWhatsappConsult('היי נטע! אשמח לקבל פרטים ולתאם מפגש ניתוח נומרולוגי אישי 1:1')" class="editorial-btn w-full py-3.5 px-6 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm inline-flex items-center justify-center gap-2">
                                 <span>לפרטים ותיאום מפגש בוואצפ</span>
                                 <span>💬</span>
                             </button>
@@ -1020,7 +1021,7 @@
                     <div class="w-11 h-11 rounded-full bg-sun text-espresso border border-white/60 font-serif text-lg font-bold flex items-center justify-center mx-auto">2</div>
                     <h3 class="font-serif text-xl font-bold text-white">מזינים שם מלא ותאריך לידה</h3>
                     <p class="text-xs sm:text-sm text-cream/90 leading-relaxed">
-                        ממלאים בטופס ההזמנה את השם המלא (כולל שם אמצעי אם יש) ותאריך הלידה הלועזי המדויק.
+                        ממלאים בטופס ההזמנה את השם המלא (כולל שם אמצעי אם יש) ותאריך הלידה הלועזי המדויק בפורמט יום/חודש/שנה.
                     </p>
                 </div>
 
@@ -1028,7 +1029,7 @@
                     <div class="w-11 h-11 rounded-full bg-cream text-forest border border-gold font-serif text-lg font-bold flex items-center justify-center mx-auto">3</div>
                     <h3 class="font-serif text-xl font-bold text-white">ניתוח אישי ושליחה אליכם</h3>
                     <p class="text-xs sm:text-sm text-cream/90 leading-relaxed">
-                        אני מנתחת את המפה באופן אישי, מעצבת באהבה ושולחת אליכם ישירות לוואטסאפ ולמייל.
+                        אני מנתחת את המפה באופן אישי, מעצבת באהבה ושולחת אליכם ישירות לוואטסאפ ולמייל תוך עד 2 ימי עסקים מרגע השלמת התשלום.
                     </p>
                 </div>
             </div>
@@ -1044,7 +1045,7 @@
                     מתלבטים לגבי כתיב השם או פלטת הצבעים? רוצים לשאול על השנה האישית במפה למבוגרים? או שאולי כבר קיבלתם את המפה ורוצים להעמיק יחד? אני זמינה עבורכם באהבה לפני ההזמנה וגם אחריה.
                 </p>
                 <div class="pt-1 flex justify-center">
-                    <button onclick="openWhatsappConsult('היי נטע! אשמח להתייעץ איתך לגבי בחירת מפת נשמה')" class="editorial-btn inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-sun hover:bg-[#E8D2A0] text-espresso border border-white/60 font-bold text-xs sm:text-sm shadow-xs">
+                    <button type="button" onclick="openWhatsappConsult('היי נטע! אשמח להתייעץ איתך לגבי בחירת מפת נשמה')" class="editorial-btn inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-sun hover:bg-[#E8D2A0] text-espresso border border-white/60 font-bold text-xs sm:text-sm shadow-xs">
                         <span>התייעצות מהירה בוואטסאפ</span>
                         <span>💬</span>
                     </button>
@@ -1097,7 +1098,7 @@
         </div>
     </section>
 
-    <!-- FAQ Section -->
+    <!-- FAQ Section (Aligned delivery time: "תוך עד 2 ימי עסקים מרגע השלמת התשלום") -->
     <section id="faq" class="py-10 sm:py-14 max-w-3xl mx-auto px-4 sm:px-6 reveal-on-scroll">
         <div class="text-center mb-8">
             <span class="text-xs font-semibold tracking-widest uppercase text-gold">✦ כל מה שחשוב לדעת ✦</span>
@@ -1143,7 +1144,7 @@
                     <span class="text-gold text-xl group-open:rotate-45 transition-transform shrink-0">+</span>
                 </summary>
                 <p class="text-xs sm:text-sm text-espressoLight mt-3 leading-relaxed">
-                    כל מפה נכתבת ומעוצבת מאפס במיוחד עבורכם. את <strong>מפת הנשמה הדיגיטלית</strong> תקבלו ישירות לוואטסאפ ולמייל תוך עד שני ימי עסקים מרגע ההזמנה – מוכנה לשמירה בנייד, לשליחה כמתנה או להדפסה עצמאית בכל גודל שתבחרו!
+                    כל מפה נכתבת ומעוצבת מאפס במיוחד עבורכם. את <strong>מפת הנשמה הדיגיטלית</strong> תקבלו ישירות לוואטסאפ ולמייל <strong>תוך עד 2 ימי עסקים מרגע השלמת התשלום</strong> – מוכנה לשמירה בנייד, לשליחה כמתנה או להדפסה עצמאית בכל גודל שתבחרו!
                 </p>
             </details>
 
@@ -1213,7 +1214,7 @@
                 </p>
                 <div class="pt-1 flex flex-wrap items-center justify-center gap-4">
                     <button type="button" onclick="openTermsModal()" class="underline font-semibold text-forest hover:text-espresso transition-colors">
-                        תקנון האתר ומדיניות ביטולים
+                        תקנון האתר, מדיניות ביטולים ופרטיות
                     </button>
                 </div>
             </div>
@@ -1284,12 +1285,12 @@
         </div>
     </div>
 
-    <!-- Terms & Conditions Modal -->
+    <!-- Terms, Cancellation & Privacy Policy Modal -->
     <div id="terms-modal" class="hidden fixed inset-0 z-[60] bg-espresso/50 backdrop-blur-xs flex items-center justify-center p-4" onclick="closeTermsModal()">
         <div class="bg-cream rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-xl border border-gold/40 relative max-h-[88dvh] overflow-y-auto text-right space-y-4" onclick="event.stopPropagation()">
             <div class="flex items-start justify-between gap-3 border-b border-gold/25 pb-3">
                 <div>
-                    <span class="text-xs font-semibold text-gold block mb-1">✦ תקנון ותנאי שימוש ורכישה</span>
+                    <span class="text-xs font-semibold text-gold block mb-1">✦ תקנון, תנאי רכישה ומדיניות פרטיות</span>
                     <h3 class="font-serif text-2xl font-bold text-espresso">תקנון האתר – "סיפור הנשמה שלי"</h3>
                 </div>
                 <button type="button" onclick="closeTermsModal()" aria-label="סגירת תקנון" class="w-9 h-9 rounded-full bg-creamDark flex items-center justify-center text-espresso hover:bg-forest hover:text-white transition-colors shrink-0">✕</button>
@@ -1316,7 +1317,7 @@
                 <section class="bg-white rounded-xl p-4 border border-sand space-y-1.5">
                     <h4 class="font-semibold text-espresso text-sm">3. זמני אספקה ומשלוחים</h4>
                     <ul class="list-disc list-inside space-y-1">
-                        <li><strong>מפת נשמה דיגיטלית (PDF):</strong> תישלח ישירות לוואטסאפ ולכתובת המייל שהוזנו בהזמנה תוך <strong>עד 2 ימי עסקים</strong> ממועד השלמת התשלום.</li>
+                        <li><strong>מפת נשמה דיגיטלית (PDF):</strong> תישלח ישירות לוואטסאפ ולכתובת המייל שהוזנו בהזמנה <strong>תוך עד 2 ימי עסקים מרגע השלמת התשלום</strong>.</li>
                         <li><strong>מוצרים מודפסים (כאשר זמינים לרכישה):</strong> זמני הייצור והמשלוח יפורטו בדף המוצר בעת ההזמנה.</li>
                     </ul>
                 </section>
@@ -1341,7 +1342,10 @@
                 <section class="bg-white rounded-xl p-4 border border-sand space-y-1.5">
                     <h4 class="font-semibold text-espresso text-sm">6. קניין רוחני ושמירה על פרטיות</h4>
                     <p>
-                        כל הזכויות, העיצובים הגרפיים, האיורים, התבניות והטקסטים שייכים בלעדית לנטע שוורצברג – "סיפור הנשמה שלי". הקובץ הדיגיטלי מיועד לשימוש אישי ומשפחתי בלבד ואין להפיצו או למכור אותו מסחרית. פרטי הלקוחות נשמרים בסודיות מלאה ומשמשים אך ורק להכנת ההזמנה ולשליחתה.
+                        כל הזכויות, העיצובים הגרפיים, האיורים, התבניות והטקסטים שייכים בלעדית לנטע שוורצברג – "סיפור הנשמה שלי". הקובץ הדיגיטלי מיועד לשימוש אישי ומשפחתי בלבד ואין להפיצו או למכור אותו מסחרית.
+                    </p>
+                    <p>
+                        <strong>מדיניות פרטיות ואבטחת מידע:</strong> פרטי ההזמנה (שם המזמין/ה, טלפון, אימייל, ושם ותאריך הלידה של מקבל/ת המפה) נשמרים בגיליון Google Sheets מאובטח של העסק אך ורק לצורך הפקת המפה האישית, משלוחה ושירות לקוחות. הגישה לנתונים מוגבלת לנטע שוורצברג בלבד ואינה מועברת לצד שלישי (לסולק האשראי מועבר מספר הזמנה בלבד). הנתונים נשמרים לתקופה של עד 12 חודשים ממועד השלמת ההזמנה לצורכי תמיכה ושחזור קובץ עבור הלקוח/ה, ויימחקו מוקדם יותר לפי פנייה בוואטסאפ או במייל.
                     </p>
                 </section>
             </div>
@@ -1379,22 +1383,22 @@
         </div>
     </div>
 
-    <!-- Order Confirmed After Payment Success Modal -->
+    <!-- Order Status Modal (Verified Server-Side Payment Result) -->
     <div id="payment-confirmed-modal" class="hidden fixed inset-0 z-[70] bg-espresso/55 backdrop-blur-xs flex items-center justify-center p-4" onclick="closePaymentConfirmedModal()">
         <div class="bg-cream rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-xl border border-gold/55 relative text-center space-y-4 max-h-[90dvh] overflow-y-auto" onclick="event.stopPropagation()">
             <button type="button" onclick="closePaymentConfirmedModal()" aria-label="סגירה" class="absolute top-4 left-4 w-8 h-8 rounded-full bg-creamDark flex items-center justify-center text-espresso hover:bg-forest hover:text-white transition-colors">✕</button>
-            <div class="w-16 h-16 mx-auto rounded-full bg-forest text-cream border-2 border-gold flex items-center justify-center text-3xl shadow-xs">
+            <div id="confirmed-modal-icon" class="w-16 h-16 mx-auto rounded-full bg-forest text-cream border-2 border-gold flex items-center justify-center text-3xl shadow-xs">
                 ✓
             </div>
-            <span class="text-xs font-semibold text-gold tracking-wide block">✦ תודה רבה! הרכישה בוצעה בהצלחה ✦</span>
-            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso leading-tight">תודה שבחרת בי ליצור את סיפור הנשמה</h3>
-            <p class="text-xs sm:text-sm text-espressoLight leading-relaxed">
-                התשלום אושר ופרטי ההזמנה נקלטו אצלי בהצלחה. אני מתחילה לעבוד באהבה על המפה האישית, והיא תישלח אליך ישירות לוואטסאפ ולמייל תוך <strong>עד 2 ימי עסקים</strong>.
+            <span id="confirmed-modal-badge" class="text-xs font-semibold text-gold tracking-wide block">✦ תודה רבה! הרכישה אומתה ובוצעה בהצלחה ✦</span>
+            <h3 id="confirmed-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-espresso leading-tight">תודה שבחרת בי ליצור את סיפור הנשמה</h3>
+            <p id="confirmed-modal-body" class="text-xs sm:text-sm text-espressoLight leading-relaxed">
+                התשלום אומת מול הסולק ופרטי ההזמנה נקלטו במערכת. אני מתחילה לעבוד באהבה על המפה האישית, והיא תישלח אליך ישירות לוואטסאפ ולמייל תוך <strong>עד 2 ימי עסקים מרגע השלמת התשלום</strong>.
             </p>
             <div id="confirmed-order-summary-box" class="hidden bg-white rounded-xl p-3.5 border border-gold/35 text-right text-xs text-espresso space-y-1"></div>
             <div class="space-y-2 pt-1">
                 <button type="button" id="confirmed-whatsapp-btn" onclick="sendConfirmedOrderWhatsapp()" class="hidden w-full py-3 rounded-full bg-[#E9F5EE] hover:bg-[#DCF0E4] border border-sage/45 text-forest font-semibold text-xs transition-colors flex items-center justify-center gap-1.5">
-                    <span>לשליחת אישור ההזמנה גם אליי בוואטסאפ</span>
+                    <span>לפנייה מהירה אליי בוואטסאפ</span>
                     <span>💬</span>
                 </button>
                 <button type="button" onclick="closePaymentConfirmedModal()" class="w-full py-3.5 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm transition-colors">
@@ -1407,7 +1411,7 @@
     <!-- Personalization Modal -->
     <div id="customize-modal" class="hidden fixed inset-0 z-50 bg-espresso/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
         <div class="bg-cream rounded-t-2xl sm:rounded-2xl max-w-lg w-full p-5 sm:p-8 shadow-xl border-t sm:border border-gold/40 relative max-h-[92dvh] overflow-y-auto">
-            <button onclick="closeCustomizeModal()" aria-label="סגירת חלונית" class="sticky top-0 float-left z-30 w-9 h-9 rounded-full bg-creamDark flex items-center justify-center text-espresso hover:bg-forest hover:text-white transition-colors">✕</button>
+            <button type="button" onclick="closeCustomizeModal()" aria-label="סגירת חלונית" class="sticky top-0 float-left z-30 w-9 h-9 rounded-full bg-creamDark flex items-center justify-center text-espresso hover:bg-forest hover:text-white transition-colors">✕</button>
             
             <span class="text-xs font-semibold text-gold uppercase tracking-wider">✦ התאמה אישית למזכרת</span>
             <h3 id="modal-product-title" class="font-serif text-xl sm:text-2xl font-bold text-espresso mt-1">שם המוצר</h3>
@@ -1437,14 +1441,14 @@
                     <!-- B. DIGITAL SOUL MAP REAL PHOTO + LIVE BADGE PREVIEW -->
                     <div id="real-preview-digital" class="hidden w-full flex flex-col items-center space-y-2">
                         <div id="dig-real-photo-wrapper" class="w-52 sm:w-56 aspect-[3/4] rounded-xl bg-white border border-gold/55 shadow-sm overflow-hidden relative">
-                            <img id="dig-real-photo-img" src="mapat-neshama-pink.webp" alt="תצוגה מקדימה של מפת הנשמה הדיגיטלית" class="w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300" onerror="handleDigitalPreviewImgError(this, 'modal')">
+                            <img id="dig-real-photo-img" src="mapat-neshama-pink.webp" alt="תצוגה מקדימה להמחשה של מפת הנשמה הדיגיטלית" class="w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300" onerror="handleDigitalPreviewImgError(this, 'modal')">
                         </div>
 
-                        <!-- Adult Dynamic Design Card (shown only when Adult is selected) -->
+                        <!-- Adult Dynamic Design Card (Fictional example name marked clearly) -->
                         <div id="dig-adult-card-box" class="hidden w-60 h-72 rounded-xl shadow-sm p-4 flex flex-col justify-between text-center bg-cream border border-gold/60 text-espresso">
                             <div>
                                 <span class="text-[10px] font-semibold text-forest block">קוד הנשמה למבוגרים • עיצוב משתנה</span>
-                                <h4 id="dig-live-name" class="mockup-fixed-xl font-serif text-xl font-bold mt-2">שירה לוי</h4>
+                                <h4 id="dig-live-name" class="mockup-fixed-xl font-serif text-xl font-bold mt-2">שירה לוי (לדוגמה)</h4>
                                 <p id="dig-live-date" class="mockup-fixed-xs text-xs font-medium opacity-80 mt-0.5">15/08/1990</p>
                             </div>
                             <div class="my-auto space-y-1.5 px-2 py-2">
@@ -1455,7 +1459,7 @@
                             <span class="mockup-fixed-xs font-serif text-xs font-bold block">סיפור הנשמה שלי</span>
                         </div>
 
-                        <span id="dig-real-photo-label" class="text-[11px] font-medium text-espressoLight">דוגמה לעיצוב הוורוד • המפה שלך תותאם אישית לשם ולתאריך</span>
+                        <span id="dig-real-photo-label" class="text-[11px] font-medium text-espressoLight">דוגמה להמחשה לעיצוב הוורוד • המפה שלך תותאם אישית לשם ולתאריך</span>
                     </div>
 
                     <!-- C. PREMIUM ALBUM -->
@@ -1512,12 +1516,12 @@
 
                 <div>
                     <label class="block text-xs font-semibold text-espresso mb-1">שם מלא (כפי שיופיע בעיצוב) *</label>
-                    <input type="text" id="input-child-name" oninput="updateLiveModalPreview()" required placeholder="לדוגמה: ירדן כהן / אלון כהן" class="w-full px-4 py-2.5 rounded-xl bg-white border border-sand text-sm focus:outline-none focus:border-gold">
+                    <input type="text" id="input-child-name" oninput="updateLiveModalPreview()" required placeholder="שם לדוגמה: ירדן לוי / אלון כהן" class="w-full px-4 py-2.5 rounded-xl bg-white border border-sand text-sm focus:outline-none focus:border-gold">
                 </div>
 
                 <div>
-                    <label class="block text-xs font-semibold text-espresso mb-1">תאריך לידה לועזי מדויק *</label>
-                    <input type="date" id="input-birth-date" oninput="updateLiveModalPreview()" required class="w-full px-4 py-2.5 rounded-xl bg-white border border-sand text-sm focus:outline-none focus:border-gold">
+                    <label class="block text-xs font-semibold text-espresso mb-1">תאריך לידה לועזי מדויק (יום/חודש/שנה) *</label>
+                    <input type="text" id="input-birth-date" inputmode="numeric" maxlength="10" oninput="handleIsraeliDateInput(this); updateLiveModalPreview()" required placeholder="יום/חודש/שנה (לדוגמה: 14/05/2025)" class="w-full px-4 py-2.5 rounded-xl bg-white border border-sand text-sm text-right focus:outline-none focus:border-gold">
                 </div>
 
                 <div id="album-edition-wrapper" class="hidden bg-white p-3.5 rounded-xl border border-sand space-y-2">
@@ -1604,8 +1608,13 @@
 
                 <div>
                     <label class="block text-xs font-semibold text-espresso mb-1">הקדשה אישית או דגש מיוחד לשנה הקרובה (אופציונלי)</label>
-                    <textarea id="input-notes" rows="2" placeholder="לדוגמה: מתנה ליום הולדת 35! באהבה..." class="w-full px-4 py-2 rounded-xl bg-white border border-sand text-sm focus:outline-none focus:border-gold"></textarea>
+                    <textarea id="input-notes" rows="2" placeholder="לדוגמה: מתנה ליום הולדת! באהבה..." class="w-full px-4 py-2 rounded-xl bg-white border border-sand text-sm focus:outline-none focus:border-gold"></textarea>
                 </div>
+
+                <!-- Short Privacy Notice inside Personalization Modal -->
+                <p class="text-[11px] text-espressoLight bg-white/80 rounded-xl px-3 py-2 border border-sand leading-snug">
+                    🔒 <strong>פרטיות ואבטחה:</strong> פרטי ההזמנה נשמרים בגיליון Google Sheets מאובטח של העסק, חשופים לנטע שוורצברג בלבד לצורך הכנת המפה ונשמרים עד 12 חודשים (לסולק נשלח מספר הזמנה בלבד).
+                </p>
 
                 <button type="submit" class="w-full py-3.5 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-sm transition-colors">
                     הוספה לסל הקניות
@@ -1620,14 +1629,14 @@
             <div>
                 <div class="flex items-center justify-between border-b border-gold/25 pb-3">
                     <h3 class="font-serif text-xl sm:text-2xl font-bold text-espresso">סל הקניות ותשלום</h3>
-                    <button onclick="toggleCart()" aria-label="סגירת סל קניות" class="w-9 h-9 rounded-full bg-creamDark flex items-center justify-center text-espresso hover:bg-forest hover:text-white transition-colors">✕</button>
+                    <button type="button" onclick="toggleCart()" aria-label="סגירת סל קניות" class="w-9 h-9 rounded-full bg-creamDark flex items-center justify-center text-espresso hover:bg-forest hover:text-white transition-colors">✕</button>
                 </div>
 
                 <div id="cart-items-container" class="mt-3 space-y-2.5 max-h-[24dvh] overflow-y-auto">
                     <p class="text-sm text-espressoLight text-center py-8">הסל שלך עדיין ריק</p>
                 </div>
 
-                <!-- Smart Order Bump / Upsell Box -->
+                <!-- Smart Order Bump / Upsell Box (Requires Name & Birth Date when enabled) -->
                 <div id="cart-upsell-section" class="hidden mt-3.5 space-y-2.5">
                     
                     <div id="upsell-family-card" class="rounded-xl bg-white border border-gold/65 p-3.5 text-right transition-colors">
@@ -1645,9 +1654,10 @@
                         </label>
 
                         <div id="upsell-family-fields" class="hidden mt-2.5 pt-2.5 border-t border-gold/25 space-y-2">
+                            <span class="text-[11px] font-semibold text-forest block">פרטי מקבל/ת המפה הנוספת (חובה בעת בחירת ההטבה):</span>
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
                                 <input type="text" id="upsell-member-name" oninput="syncUpsellData()" placeholder="שם מלא למפה הנוספת *" class="w-full px-3 py-2 rounded-lg bg-cream border border-sand text-xs focus:outline-none focus:border-gold">
-                                <input type="date" id="upsell-member-date" oninput="syncUpsellData()" class="w-full px-3 py-2 rounded-lg bg-cream border border-sand text-xs focus:outline-none focus:border-gold">
+                                <input type="text" id="upsell-member-date" inputmode="numeric" maxlength="10" oninput="handleIsraeliDateInput(this); syncUpsellData()" placeholder="יום/חודש/שנה *" class="w-full px-3 py-2 rounded-lg bg-cream border border-sand text-xs text-right focus:outline-none focus:border-gold">
                             </div>
                             <select id="upsell-member-type" onchange="syncUpsellData()" class="w-full px-3 py-2 rounded-lg bg-cream border border-sand text-xs text-espresso focus:outline-none focus:border-gold">
                                 <option value="ילדה (עיצוב ורוד)">עבור ילדה • עיצוב ורוד</option>
@@ -1671,13 +1681,16 @@
 
                 </div>
 
-                <!-- Customer & Delivery Details -->
+                <!-- Customer & Delivery Details (Email enforced as mandatory) -->
                 <div id="checkout-customer-form" class="mt-3.5 pt-3 border-t border-gold/25 space-y-2 text-right">
                     <span class="text-xs font-semibold text-forest block">פרטי המזמין/ה לקבלת המפה:</span>
-                    <input type="text" id="cust-name" placeholder="שם מלא שלך *" class="w-full px-3.5 py-2 rounded-xl bg-white border border-sand text-xs focus:outline-none focus:border-gold">
-                    <input type="tel" id="cust-phone" placeholder="טלפון נייד (לוואטסאפ) *" class="w-full px-3.5 py-2 rounded-xl bg-white border border-sand text-xs focus:outline-none focus:border-gold">
-                    <input type="email" id="cust-email" placeholder="כתובת אימייל לקבלת הקובץ *" class="w-full px-3.5 py-2 rounded-xl bg-white border border-sand text-xs focus:outline-none focus:border-gold">
+                    <input type="text" id="cust-name" required placeholder="שם מלא שלך *" class="w-full px-3.5 py-2 rounded-xl bg-white border border-sand text-xs focus:outline-none focus:border-gold">
+                    <input type="tel" id="cust-phone" required placeholder="טלפון נייד (לוואטסאפ) *" class="w-full px-3.5 py-2 rounded-xl bg-white border border-sand text-xs focus:outline-none focus:border-gold">
+                    <input type="email" id="cust-email" required placeholder="כתובת אימייל לקבלת הקובץ *" class="w-full px-3.5 py-2 rounded-xl bg-white border border-sand text-xs focus:outline-none focus:border-gold">
                     <input type="text" id="cust-address" placeholder="הערות למשלוח או קבלה (אופציונלי)" class="w-full px-3.5 py-2 rounded-xl bg-white border border-sand text-xs focus:outline-none focus:border-gold">
+                    <p class="text-[11px] text-espressoLight leading-snug pt-0.5">
+                        🔒 פרטי ההזמנה נשמרים ב-Google Sheets מאובטח, נגישים לנטע שוורצברג בלבד לצורך הכנת המפה ונשמרים עד 12 חודשים. לסולק מועבר מספר הזמנה בלבד.
+                    </p>
                 </div>
             </div>
 
@@ -1693,22 +1706,22 @@
                         <span class="text-xs text-espresso leading-snug">
                             קראתי ואני מאשר/ת את
                             <button type="button" onclick="event.preventDefault(); openTermsModal();" class="font-semibold text-forest underline hover:text-espresso">
-                                תקנון האתר ומדיניות הביטולים
+                                תקנון האתר, מדיניות הביטולים והפרטיות
                             </button>
                             (מוצרים בהתאמה אישית) <span class="text-red-600 font-bold">*</span>
                         </span>
                     </label>
                     <p id="terms-error-msg" class="hidden text-xs font-semibold text-red-600 mt-1.5 pr-6">
-                        יש לסמן אישור קריאת תקנון האתר ומדיניות הביטולים לפני השלמת ההזמנה.
+                        יש לסמן אישור קריאת תקנון האתר, מדיניות הביטולים והפרטיות לפני השלמת ההזמנה.
                     </p>
                 </div>
 
-                <button onclick="proceedToCreditCardCheckout()" class="w-full py-3.5 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2">
+                <button type="button" id="btn-card-checkout" onclick="proceedToCreditCardCheckout()" class="w-full py-3.5 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2">
                     <span>מעבר לתשלום מאובטח באשראי / Bit</span>
                     <span>💳</span>
                 </button>
 
-                <button onclick="checkoutViaWhatsApp()" class="w-full py-2.5 rounded-full bg-[#E9F5EE] hover:bg-[#DCF0E4] border border-sage/45 text-forest font-semibold text-xs transition-colors flex items-center justify-center gap-2">
+                <button type="button" onclick="checkoutViaWhatsApp()" class="w-full py-2.5 rounded-full bg-[#E9F5EE] hover:bg-[#DCF0E4] border border-sage/45 text-forest font-semibold text-xs transition-colors flex items-center justify-center gap-2">
                     <span>או שליחת ההזמנה ישירות לוואטסאפ</span>
                     <span>💬</span>
                 </button>
@@ -1716,13 +1729,13 @@
         </div>
     </div>
 
-    <!-- Hidden Official UPay Checkout Form (Submitted automatically with exact cart amount & returnurl) -->
+    <!-- Hidden Official UPay Checkout Form (Data-minimized: sends ONLY orderId in paymentdetails, plus server IPN webhook URL) -->
     <form id="upay-checkout-form" name="upayform" action="https://app.upay.co.il/API6/clientsecure/redirectpage.php" method="post" class="hidden">
         <input type="hidden" value="nshvar18@gmail.com" name="email">
         <input type="hidden" id="upay-amount-field" value="119" name="amount">
-        <input type="hidden" value="https://sipur-haneshama.com/?payment_status=success" name="returnurl">
-        <input type="hidden" value="" name="ipnurl">
-        <input type="hidden" id="upay-details-field" value="רכישת מתנה- ניתוח נומרולוגי" name="paymentdetails">
+        <input type="hidden" id="upay-returnurl-field" value="https://sipur-haneshama.com/?payment_status=returned" name="returnurl">
+        <input type="hidden" id="upay-ipnurl-field" value="" name="ipnurl">
+        <input type="hidden" id="upay-details-field" value="הזמנה מס' ORD-000 - מפת נשמה דיגיטלית" name="paymentdetails">
         <input type="hidden" value="1" name="maxpayments">
         <input type="hidden" value="1" name="livesystem">
         <input type="hidden" value="" name="commissionreduction">
@@ -1974,7 +1987,7 @@
                 card.className = 'mockup-lock relative blush-card rounded-2xl p-4 sm:p-6 shadow-sm border border-gold/40 transition-all duration-300';
                 if (docImg) {
                     docImg.src = 'mapat-neshama-pink.webp';
-                    docImg.alt = 'דוגמה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב ורוד';
+                    docImg.alt = 'דוגמה להמחשה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב ורוד';
                     docImg.className = 'w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300';
                 }
             } else {
@@ -1983,7 +1996,7 @@
                 card.className = 'mockup-lock relative sky-card rounded-2xl p-4 sm:p-6 shadow-sm border border-gold/40 transition-all duration-300';
                 if (docImg) {
                     docImg.src = 'mapat-neshama-blue.webp';
-                    docImg.alt = 'דוגמה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב כחול';
+                    docImg.alt = 'דוגמה להמחשה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב כחול';
                     docImg.className = 'w-full h-full object-contain bg-[#164A7A] transition-all duration-300';
                 }
             }
@@ -2056,14 +2069,43 @@
         };
         const pastedAlbumPhotos = JSON.parse(localStorage.getItem('soulStory_albPhotos') || '{}');
 
-        function formatHebrewDate(isoStr) {
-            if (!isoStr) return '21/04/2026';
-            const parts = isoStr.split('-');
-            if (parts.length !== 3) return isoStr;
-            return `${parts[2]}/${parts[1]}/${parts[0]}`;
+        /* Israeli Date Formatter & Input Mask (DD/MM/YYYY) */
+        function handleIsraeliDateInput(inputEl) {
+            let digits = inputEl.value.replace(/\D/g, '').slice(0, 8);
+            let formatted = '';
+            if (digits.length > 0) {
+                formatted = digits.slice(0, 2);
+            }
+            if (digits.length >= 3) {
+                formatted += '/' + digits.slice(2, 4);
+            }
+            if (digits.length >= 5) {
+                formatted += '/' + digits.slice(4, 8);
+            }
+            inputEl.value = formatted;
         }
 
-        function openCustomizeModal(title, priceStr, priceNum, defaultRecipient) {
+        function isValidIsraeliDate(dateStr) {
+            const match = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec((dateStr || '').trim());
+            if (!match) return false;
+            const day = Number(match[1]);
+            const month = Number(match[2]);
+            const year = Number(match[3]);
+            if (year < 1920 || year > 2030 || month < 1 || month > 12 || day < 1 || day > 31) return false;
+            const d = new Date(year, month - 1, day);
+            return d.getFullYear() === year && d.getMonth() === month - 1 && d.getDate() === day;
+        }
+
+        function formatHebrewDate(val) {
+            if (!val) return '';
+            const trimmed = val.trim();
+            if (/^\d{2}\/\d{2}\/\d{4}$/.test(trimmed)) return trimmed;
+            const parts = trimmed.split('-');
+            if (parts.length === 3) return `${parts[2]}/${parts[1]}/${parts[0]}`;
+            return trimmed;
+        }
+
+        function openCustomizeModal(title, priceStr, priceNum, defaultRecipient, preferredDesign) {
             currentProduct.title = title;
             currentProduct.price = priceNum;
 
@@ -2078,6 +2120,13 @@
                 const targetRadio = document.querySelector(`input[name="recipient-type"][value="${defaultRecipient}"]`);
                 if (targetRadio) targetRadio.checked = true;
             }
+
+            // Apply selected color design from homepage/catalog directly to the order form
+            const activeDesign = preferredDesign || heroAlbumEdition || 'pink';
+            const color2Radio = document.querySelector(`input[name="color-theme-2"][data-design="${activeDesign}"]`);
+            if (color2Radio) color2Radio.checked = true;
+            const color4Radio = document.querySelector(`input[name="color-theme"][data-design="${activeDesign}"]`);
+            if (color4Radio) color4Radio.checked = true;
 
             const accBox = document.getElementById('real-photo-accordion-box');
             const digBox = document.getElementById('real-preview-digital');
@@ -2131,7 +2180,7 @@
 
         function updateLiveModalPreview() {
             const rawName = (document.getElementById('input-child-name')?.value || '').trim();
-            const rawDate = document.getElementById('input-birth-date')?.value || '';
+            const rawDate = (document.getElementById('input-birth-date')?.value || '').trim();
             const formattedDate = formatHebrewDate(rawDate);
             const recipientType = document.querySelector('input[name="recipient-type"]:checked')?.value || 'תינוק/ת או ילד/ה';
             const isAdult = recipientType === 'מבוגר/ת';
@@ -2182,8 +2231,8 @@
 
                     if (realPhotoWrap) realPhotoWrap.classList.add('hidden');
                     if (adultCardBox) adultCardBox.classList.remove('hidden');
-                    if (digName) digName.textContent = rawName || 'שירה לוי';
-                    if (digDate) digDate.textContent = rawDate ? formattedDate : '15/08/1990';
+                    if (digName) digName.textContent = rawName || 'שירה לוי (לדוגמה)';
+                    if (digDate) digDate.textContent = formattedDate || '15/08/1990';
                     if (realPhotoLabel) realPhotoLabel.textContent = 'עיצוב משתנה ואישי למבוגרים • כולל ניתוח השנה האישית';
                 } else {
                     colorsAdult.classList.add('hidden');
@@ -2203,11 +2252,11 @@
                         if (design === 'blue') {
                             realPhotoImg.src = 'mapat-neshama-blue.webp';
                             realPhotoImg.className = 'w-full h-full object-contain bg-[#164A7A] transition-all duration-300';
-                            if (realPhotoLabel) realPhotoLabel.textContent = 'דוגמה לעיצוב הכחול • המפה שלך תותאם אישית לשם ולתאריך';
+                            if (realPhotoLabel) realPhotoLabel.textContent = 'דוגמה להמחשה לעיצוב הכחול • המפה שלך תותאם אישית לשם ולתאריך';
                         } else {
                             realPhotoImg.src = 'mapat-neshama-pink.webp';
                             realPhotoImg.className = 'w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300';
-                            if (realPhotoLabel) realPhotoLabel.textContent = 'דוגמה לעיצוב הוורוד • המפה שלך תותאם אישית לשם ולתאריך';
+                            if (realPhotoLabel) realPhotoLabel.textContent = 'דוגמה להמחשה לעיצוב הוורוד • המפה שלך תותאם אישית לשם ולתאריך';
                         }
                     }
                 }
@@ -2249,6 +2298,16 @@
             const childName = document.getElementById('input-child-name').value.trim();
             const birthDate = formatHebrewDate(document.getElementById('input-birth-date').value);
             const notes = document.getElementById('input-notes').value.trim();
+
+            if (!childName) {
+                showToast('נא להזין שם מלא');
+                return;
+            }
+            if (!isValidIsraeliDate(birthDate)) {
+                showToast('נא להזין תאריך לידה תקין בפורמט יום/חודש/שנה (לדוגמה: 14/05/2025)');
+                document.getElementById('input-birth-date').focus();
+                return;
+            }
 
             let colorChoice = '';
             if (currentProduct.type === 'accordion') {
@@ -2295,7 +2354,7 @@
             }
             renderCart();
             if (checked) {
-                showToast('הטבת מפה נוספת ב-79 ₪ הופעלה');
+                showToast('הטבת מפה נוספת ב-79 ₪ הופעלה – נא למלא שם ותאריך לידה');
             }
         }
 
@@ -2344,7 +2403,7 @@
 
             container.innerHTML = cart.map(item => `
                 <div class="bg-white rounded-xl p-3.5 border border-gold/30 space-y-1 relative">
-                    <button onclick="removeFromCart(${item.id})" class="absolute top-3 left-3 text-xs text-espressoLight hover:text-red-600">✕</button>
+                    <button type="button" onclick="removeFromCart(${item.id})" class="absolute top-3 left-3 text-xs text-espressoLight hover:text-red-600">✕</button>
                     <h4 class="font-serif font-bold text-espresso text-sm sm:text-base">${item.title}</h4>
                     <p class="text-xs text-forest font-medium">עבור: ${item.childName} (${item.birthDate}) • ${item.recipientType}</p>
                     <p class="text-xs text-espressoLight">עיצוב: ${item.colorChoice}${item.editionChoice ? ` • ${item.editionChoice}` : ''}</p>
@@ -2422,11 +2481,84 @@
             };
         }
 
+        function isValidEmail(email) {
+            return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test((email || '').trim());
+        }
+
+        function validateCheckoutForms(requireEmail) {
+            if (cart.length === 0) {
+                showToast('הוסיפו קודם מוצר לסל הקניות');
+                return false;
+            }
+
+            // Enforce 79 ILS upsell recipient name & valid Israeli birth date when checked
+            if (upsellFamily.enabled) {
+                syncUpsellData();
+                const upNameEl = document.getElementById('upsell-member-name');
+                const upDateEl = document.getElementById('upsell-member-date');
+                if (!upsellFamily.name) {
+                    if (upNameEl) {
+                        upNameEl.classList.add('border-red-500');
+                        upNameEl.focus();
+                    }
+                    showToast('נא למלא שם מלא עבור המפה הנוספת (הטבת 79 ₪)');
+                    return false;
+                } else if (upNameEl) {
+                    upNameEl.classList.remove('border-red-500');
+                }
+
+                if (!isValidIsraeliDate(upsellFamily.birthDate)) {
+                    if (upDateEl) {
+                        upDateEl.classList.add('border-red-500');
+                        upDateEl.focus();
+                    }
+                    showToast('נא למלא תאריך לידה תקין (יום/חודש/שנה) עבור המפה הנוספת');
+                    return false;
+                } else if (upDateEl) {
+                    upDateEl.classList.remove('border-red-500');
+                }
+            }
+
+            const cust = getCustomerDetails();
+            const nameEl = document.getElementById('cust-name');
+            const phoneEl = document.getElementById('cust-phone');
+            const emailEl = document.getElementById('cust-email');
+
+            if (!cust.customerName) {
+                if (nameEl) { nameEl.classList.add('border-red-500'); nameEl.focus(); }
+                showToast('נא למלא שם מלא של המזמין/ה');
+                return false;
+            } else if (nameEl) {
+                nameEl.classList.remove('border-red-500');
+            }
+
+            if (!cust.customerPhone) {
+                if (phoneEl) { phoneEl.classList.add('border-red-500'); phoneEl.focus(); }
+                showToast('נא למלא מספר טלפון נייד');
+                return false;
+            } else if (phoneEl) {
+                phoneEl.classList.remove('border-red-500');
+            }
+
+            if (requireEmail || cust.customerEmail) {
+                if (!isValidEmail(cust.customerEmail)) {
+                    if (emailEl) { emailEl.classList.add('border-red-500'); emailEl.focus(); }
+                    showToast('נא למלא כתובת אימייל תקינה לקבלת המפה');
+                    return false;
+                } else if (emailEl) {
+                    emailEl.classList.remove('border-red-500');
+                }
+            }
+
+            if (!validateTermsAccepted()) return false;
+            return true;
+        }
+
         function buildOrderItemsSummaryList() {
             const list = cart.map(i => `${i.title} | עבור: ${i.childName} (${i.birthDate}) | ${i.recipientType} | צבע: ${i.colorChoice}${i.editionChoice ? ' | ' + i.editionChoice : ''}${i.notes ? ' | הקדשה: ' + i.notes : ''}`);
             if (upsellFamily.enabled) {
                 syncUpsellData();
-                list.push(`הטבת Upsell: מפת נשמה דיגיטלית נוספת (79 ₪) | עבור: ${upsellFamily.name || 'יצוין בוואטסאפ'} (${upsellFamily.birthDate}) | ${upsellFamily.style}`);
+                list.push(`הטבת Upsell: מפת נשמה דיגיטלית נוספת (79 ₪) | עבור: ${upsellFamily.name} (${upsellFamily.birthDate}) | ${upsellFamily.style}`);
             }
             return list.join(' ; ');
         }
@@ -2437,8 +2569,9 @@
             return {
                 orderId: 'ORD-' + Date.now(),
                 timestamp: new Date().toLocaleString('he-IL'),
-                paymentStatus: 'שולם ואושר ✓',
+                paymentStatus: 'ממתין לאימות סליקה (IPN/Webhook)',
                 paymentMethod: paymentMethodLabel,
+                expectedAmount: total,
                 totalAmount: `${total} ₪`,
                 termsAccepted: 'כן (אושר תקנון ומדיניות ביטולים)',
                 ...cust,
@@ -2447,72 +2580,149 @@
             };
         }
 
-        async function postPaidOrderToGoogleSheets(orderPayload) {
+        /* Step 1: Register order in Google Sheets as PENDING_VERIFICATION before redirecting to UPay */
+        async function registerPendingOrderInServer(orderPayload) {
             const webhookUrl = localStorage.getItem('soulStory_sheetsWebhook') || DEFAULT_GOOGLE_SHEETS_WEBHOOK;
-            if (!webhookUrl || !orderPayload) return;
+            if (!webhookUrl || !orderPayload) return false;
 
             try {
                 await fetch(webhookUrl, {
                     method: 'POST',
                     mode: 'no-cors',
                     headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-                    body: JSON.stringify(orderPayload)
+                    body: JSON.stringify({
+                        action: 'create_pending_order',
+                        ...orderPayload
+                    })
                 });
+                return true;
             } catch (err) {
-                console.warn('Google Sheets sync warning:', err);
+                console.error('Server pending order registration failed:', err);
+                return false;
             }
+        }
+
+        /* Step 2: Verify payment server-side via Google Apps Script API + UPay IPN confirmation */
+        async function verifyOrderPaymentServerSide(orderId, expectedAmount, transactionId) {
+            const webhookUrl = localStorage.getItem('soulStory_sheetsWebhook') || DEFAULT_GOOGLE_SHEETS_WEBHOOK;
+            if (!webhookUrl || !orderId) return { verified: false, reason: 'missing_endpoint' };
+
+            try {
+                const query = new URLSearchParams({
+                    action: 'verify_payment',
+                    orderId: orderId,
+                    expectedAmount: String(expectedAmount || ''),
+                    transactionId: String(transactionId || '')
+                });
+                const res = await fetch(`${webhookUrl}?${query.toString()}`, {
+                    method: 'GET',
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (!res.ok) return { verified: false, reason: 'http_error' };
+                const data = await res.json();
+                return {
+                    verified: Boolean(data && data.verified === true && data.sheetsSynced === true),
+                    status: data && data.status ? data.status : 'UNVERIFIED',
+                    reason: data && data.reason ? data.reason : ''
+                };
+            } catch (err) {
+                console.warn('Server payment verification check failed:', err);
+                return { verified: false, reason: 'network_error' };
+            }
+        }
+
+        function showOrderResultModal(state, orderData) {
+            const modal = document.getElementById('payment-confirmed-modal');
+            const iconEl = document.getElementById('confirmed-modal-icon');
+            const badgeEl = document.getElementById('confirmed-modal-badge');
+            const titleEl = document.getElementById('confirmed-modal-title');
+            const bodyEl = document.getElementById('confirmed-modal-body');
+            const summaryBox = document.getElementById('confirmed-order-summary-box');
+            const waBtn = document.getElementById('confirmed-whatsapp-btn');
+            if (!modal) return;
+
+            if (state === 'verified') {
+                if (iconEl) { iconEl.textContent = '✓'; iconEl.className = 'w-16 h-16 mx-auto rounded-full bg-forest text-cream border-2 border-gold flex items-center justify-center text-3xl shadow-xs'; }
+                if (badgeEl) badgeEl.textContent = '✦ תודה רבה! התשלום אומת מול הסולק ✦';
+                if (titleEl) titleEl.textContent = 'תודה שבחרת בי ליצור את סיפור הנשמה';
+                if (bodyEl) bodyEl.innerHTML = 'התשלום אומת בהצלחה בצד השרת ופרטי ההזמנה נקלטו במערכת. אני מתחילה לעבוד באהבה על המפה האישית, והיא תישלח אליך ישירות לוואטסאפ ולמייל <strong>תוך עד 2 ימי עסקים מרגע השלמת התשלום</strong>.';
+                if (orderData && summaryBox) {
+                    summaryBox.innerHTML = `
+                        <p class="font-bold text-forest border-b border-sand pb-1 mb-1">סיכום ההזמנה שאושרה (${orderData.orderId}):</p>
+                        <p><strong>מזמין/ה:</strong> ${orderData.customerName} (${orderData.customerPhone})</p>
+                        <p><strong>פירוט:</strong> ${orderData.itemsSummary}</p>
+                        <p><strong>סכום ששולם:</strong> ${orderData.totalAmount}</p>
+                    `;
+                    summaryBox.classList.remove('hidden');
+                }
+                if (waBtn) waBtn.classList.remove('hidden');
+            } else if (state === 'pending_verification') {
+                if (iconEl) { iconEl.textContent = '⏳'; iconEl.className = 'w-16 h-16 mx-auto rounded-full bg-creamDark text-forest border-2 border-gold flex items-center justify-center text-2xl shadow-xs'; }
+                if (badgeEl) badgeEl.textContent = '✦ ההזמנה ממתינה לאימות סליקה ✦';
+                if (titleEl) titleEl.textContent = 'התשלום עדיין בבדיקה מול הסולק';
+                if (bodyEl) bodyEl.innerHTML = 'טרם התקבל אישור סופי בצד השרת מחברת הסליקה (UPay) או שסנכרון הנתונים טרם הושלם. <strong>ההזמנה לא סומנה כשולמה</strong> עד לקבלת אישור רשמי מהסולק. אם חויבת, ניתן לשלוח אליי הודעה בוואטסאפ לבדיקה מיידית.';
+                if (orderData && summaryBox) {
+                    summaryBox.innerHTML = `<p><strong>מספר הזמנה לבירור:</strong> ${orderData.orderId}</p>`;
+                    summaryBox.classList.remove('hidden');
+                }
+                if (waBtn) waBtn.classList.remove('hidden');
+            } else {
+                if (iconEl) { iconEl.textContent = '!'; iconEl.className = 'w-16 h-16 mx-auto rounded-full bg-red-50 text-red-700 border-2 border-red-300 flex items-center justify-center text-2xl shadow-xs'; }
+                if (badgeEl) badgeEl.textContent = '✦ התשלום לא הושלם ✦';
+                if (titleEl) titleEl.textContent = 'התשלום בוטל או נכשל';
+                if (bodyEl) bodyEl.innerHTML = 'לא התקבל אישור חיוב מחברת הסליקה ולכן ההזמנה לא סומנה כשולמה. ניתן לנסות שוב מתוך סל הקניות או לפנות אליי בוואטסאפ לעזרה.';
+                if (summaryBox) summaryBox.classList.add('hidden');
+                if (waBtn) waBtn.classList.remove('hidden');
+            }
+
+            modal.classList.remove('hidden');
         }
 
         async function checkConfirmedPaymentReturn() {
             const urlParams = new URLSearchParams(window.location.search);
-            const status = (urlParams.get('payment_status') || urlParams.get('status') || '').toLowerCase();
-            const isPaidSuccess = status === 'success' || status === 'paid' || status === 'approved' || urlParams.get('paid') === '1';
+            const rawStatus = (urlParams.get('payment_status') || urlParams.get('status') || '').toLowerCase();
+            const orderIdParam = urlParams.get('order_id') || urlParams.get('orderId') || '';
+            const txIdParam = urlParams.get('transaction_id') || urlParams.get('txId') || urlParams.get('transactionid') || '';
 
-            if (isPaidSuccess) {
-                const rawPending = localStorage.getItem('soulStory_pendingPaidOrder');
-                let pendingOrder = null;
+            if (!rawStatus && !orderIdParam) return;
 
-                if (rawPending) {
-                    try {
-                        pendingOrder = JSON.parse(rawPending);
-                        pendingOrder.timestamp = new Date().toLocaleString('he-IL');
-                        pendingOrder.paymentStatus = 'שולם ואושר ✓';
-                        lastConfirmedOrderData = pendingOrder;
-                        await postPaidOrderToGoogleSheets(pendingOrder);
-                        localStorage.removeItem('soulStory_pendingPaidOrder');
-                    } catch (e) {
-                        console.warn('Pending order parse warning:', e);
-                    }
-                }
-
-                cart = [];
-                renderCart();
-
-                const summaryBox = document.getElementById('confirmed-order-summary-box');
-                const waBtn = document.getElementById('confirmed-whatsapp-btn');
-                if (pendingOrder && summaryBox) {
-                    summaryBox.innerHTML = `
-                        <p class="font-bold text-forest border-b border-sand pb-1 mb-1">סיכום ההזמנה שאושרה (${pendingOrder.orderId}):</p>
-                        <p><strong>מזמין/ה:</strong> ${pendingOrder.customerName || 'לקוח/ה'} (${pendingOrder.customerPhone || ''})</p>
-                        <p><strong>פירוט:</strong> ${pendingOrder.itemsSummary || ''}</p>
-                        <p><strong>סכום ששולם:</strong> ${pendingOrder.totalAmount || ''}</p>
-                    `;
-                    summaryBox.classList.remove('hidden');
-                    if (waBtn) waBtn.classList.remove('hidden');
-                }
-
-                const confirmedModal = document.getElementById('payment-confirmed-modal');
-                if (confirmedModal) confirmedModal.classList.remove('hidden');
-
-                const cleanUrl = window.location.origin + window.location.pathname;
-                window.history.replaceState({}, document.title, cleanUrl);
+            const rawPending = localStorage.getItem('soulStory_pendingPaidOrder');
+            let pendingOrder = null;
+            if (rawPending) {
+                try { pendingOrder = JSON.parse(rawPending); } catch (e) {}
             }
+
+            const targetOrderId = orderIdParam || (pendingOrder && pendingOrder.orderId) || '';
+            const expectedAmount = (pendingOrder && pendingOrder.expectedAmount) || '';
+            lastConfirmedOrderData = pendingOrder || (targetOrderId ? { orderId: targetOrderId } : null);
+
+            if (rawStatus === 'cancelled' || rawStatus === 'canceled' || rawStatus === 'failed' || rawStatus === 'error') {
+                showOrderResultModal('failed', lastConfirmedOrderData);
+            } else if (targetOrderId) {
+                // Never trust browser URL status alone: verify payment & Google Sheets sync server-side
+                const check = await verifyOrderPaymentServerSide(targetOrderId, expectedAmount, txIdParam);
+                if (check.verified) {
+                    localStorage.removeItem('soulStory_pendingPaidOrder');
+                    cart = [];
+                    renderCart();
+                    showOrderResultModal('verified', lastConfirmedOrderData);
+                } else {
+                    showOrderResultModal('pending_verification', lastConfirmedOrderData);
+                }
+            }
+
+            const cleanUrl = window.location.origin + window.location.pathname;
+            window.history.replaceState({}, document.title, cleanUrl);
         }
 
         function sendConfirmedOrderWhatsapp() {
-            if (!lastConfirmedOrderData) return;
             const o = lastConfirmedOrderData;
-            const msg = `היי נטע! ✨ השלמתי כעת תשלום באשראי/Bit באתר "סיפור הנשמה שלי":\n• מספר הזמנה: ${o.orderId}\n• שם המזמין/ה: ${o.customerName}\n• טלפון: ${o.customerPhone}\n• פרטי המפה: ${o.itemsSummary}\n• סכום ששולם: ${o.totalAmount} ✓`;
+            if (!o) {
+                openWhatsappConsult('היי נטע! אשמח לבדוק סטטוס הזמנה באתר "סיפור הנשמה שלי"');
+                return;
+            }
+            const firstName = (o.customerName || '').split(' ')[0] || 'לקוח/ה';
+            const msg = `היי נטע! ✨ אשמח להתעדכן לגבי הזמנה מס' ${o.orderId} (${firstName})`;
             openWhatsappConsult(msg);
         }
 
@@ -2521,63 +2731,66 @@
             if (modal) modal.classList.add('hidden');
         }
 
-        function proceedToCreditCardCheckout() {
-            if (cart.length === 0) {
-                showToast('הוסיפו קודם מוצר לסל הקניות');
-                return;
-            }
-            if (!validateTermsAccepted()) return;
+        async function proceedToCreditCardCheckout() {
+            if (!validateCheckoutForms(true)) return;
 
-            const cust = getCustomerDetails();
-            if (!cust.customerName || !cust.customerPhone) {
-                showToast('נא למלא שם מלא וטלפון נייד לפני התשלום');
-                return;
-            }
+            const btn = document.getElementById('btn-card-checkout');
+            if (btn) btn.disabled = true;
 
             const pendingPayload = buildPendingOrderPayload('תשלום מאובטח UPay (אשראי / Bit)');
+            const registered = await registerPendingOrderInServer(pendingPayload);
+            if (!registered) {
+                if (btn) btn.disabled = false;
+                showToast('שגיאה ברישום ההזמנה בשרת. אנא נסי שוב או פני בוואטסאפ.');
+                return;
+            }
+
             localStorage.setItem('soulStory_pendingPaidOrder', JSON.stringify(pendingPayload));
 
             const total = calculateCartTotal();
+            const webhookUrl = localStorage.getItem('soulStory_sheetsWebhook') || DEFAULT_GOOGLE_SHEETS_WEBHOOK;
             const upayForm = document.getElementById('upay-checkout-form');
             const amountField = document.getElementById('upay-amount-field');
             const detailsField = document.getElementById('upay-details-field');
+            const returnUrlField = document.getElementById('upay-returnurl-field');
+            const ipnUrlField = document.getElementById('upay-ipnurl-field');
 
             if (upayForm && amountField && detailsField) {
-                const namesList = cart.map(i => i.childName).join(', ') + (upsellFamily.enabled && upsellFamily.name ? `, ${upsellFamily.name}` : '');
                 amountField.value = String(total);
-                detailsField.value = `רכישת מתנה- ניתוח נומרולוגי (${namesList})`;
+                // Data-minimized payment description: orderId only (no child full name sent to processor)
+                detailsField.value = `הזמנה מס' ${pendingPayload.orderId} - מפת נשמה דיגיטלית`;
+                if (returnUrlField) {
+                    returnUrlField.value = `https://sipur-haneshama.com/?payment_status=returned&order_id=${encodeURIComponent(pendingPayload.orderId)}`;
+                }
+                if (ipnUrlField) {
+                    ipnUrlField.value = `${webhookUrl}?action=upay_ipn&orderId=${encodeURIComponent(pendingPayload.orderId)}&expectedAmount=${encodeURIComponent(String(total))}`;
+                }
                 showToast('מעביר לדף התשלום המאובטח של UPay...');
                 upayForm.submit();
             }
         }
 
         function checkoutViaWhatsApp() {
-            if (cart.length === 0) {
-                showToast('הוסיפו קודם מוצר לסל הקניות');
-                return;
-            }
-            if (!validateTermsAccepted()) return;
+            if (!validateCheckoutForms(false)) return;
 
             const cust = getCustomerDetails();
+            const firstCustomerName = (cust.customerName || '').split(' ')[0];
+            const orderRef = 'ORD-' + Date.now();
+
+            // Data-minimized WhatsApp draft: first name + recipient category only (no full child surname or exact birth date in chat URL)
             let itemsSummary = cart.map((item, idx) => {
-                return `${idx + 1}. *${item.title}* (${item.price} ₪)\n   • עבור: ${item.recipientType}\n   • שם מלא: ${item.childName}\n   • תאריך לידה: ${item.birthDate}\n   • עיצוב: ${item.colorChoice}${item.editionChoice ? `\n   • מהדורה: ${item.editionChoice}` : ''}${item.notes ? `\n   • הקדשה: ${item.notes}` : ''}`;
-            }).join('\n\n');
+                const childFirstName = (item.childName || '').trim().split(' ')[0];
+                return `${idx + 1}. *${item.title}* (${item.price} ₪) • עבור: ${childFirstName} (${item.recipientType}) • עיצוב: ${item.colorChoice}`;
+            }).join('\n');
 
             if (upsellFamily.enabled) {
                 syncUpsellData();
-                itemsSummary += `\n\n${cart.length + 1}. *הטבת Upsell: מפת נשמה דיגיטלית נוספת* (79 ₪ במקום 119 ₪)\n`;
-                itemsSummary += `   • שם מלא: ${upsellFamily.name || 'יצוין בהמשך'}\n`;
-                itemsSummary += `   • תאריך לידה: ${upsellFamily.birthDate}\n`;
-                itemsSummary += `   • סוג ועיצוב: ${upsellFamily.style}`;
+                const upsellFirstName = (upsellFamily.name || '').trim().split(' ')[0];
+                itemsSummary += `\n${cart.length + 1}. *מפת נשמה דיגיטלית נוספת* (79 ₪) • עבור: ${upsellFirstName} • ${upsellFamily.style}`;
             }
 
             const total = calculateCartTotal();
-            let custBlock = '';
-            if (cust.customerName || cust.customerPhone) {
-                custBlock = `\n*פרטי המזמין/ה:*\n• שם: ${cust.customerName}\n• טלפון: ${cust.customerPhone}${cust.customerEmail ? `\n• אימייל: ${cust.customerEmail}` : ''}${cust.customerAddress ? `\n• הערות: ${cust.customerAddress}` : ''}\n`;
-            }
-
-            const message = `היי נטע! 🌿 אשמח להזמין מ-"סיפור הנשמה שלי":\n${custBlock}\n*פרטי ההזמנה:*\n${itemsSummary}\n\n*סה"כ לתשלום:* ${total} ₪\n✓ מאשר/ת את תקנון האתר ומדיניות הביטולים ✨`;
+            const message = `היי נטע! 🌿 אשמח להזמין מ-"סיפור הנשמה שלי" (מס' הזמנה: ${orderRef}):\n• שם המזמין/ה: ${firstCustomerName}\n• טלפון: ${cust.customerPhone}\n\n*פרטי ההזמנה:*\n${itemsSummary}\n\n*סה"כ לתשלום:* ${total} ₪\n✓ מאשר/ת את תקנון האתר ומדיניות הפרטיות ✨`;
             const url = `https://wa.me/${NETA_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
             window.open(url, '_blank', 'noopener,noreferrer');
         }
