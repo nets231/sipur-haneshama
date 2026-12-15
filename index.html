@@ -444,14 +444,14 @@
                             
                             <!-- A. Digital Soul Map Real Photo View -->
                             <div id="hero-child-view" class="space-y-3.5">
-                                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/95 border border-gold/35 text-[11px] font-medium text-espresso">
+                                <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/95 border border-gold/45 text-[11px] font-semibold text-forest shadow-2xs">
                                     <span class="text-gold">✦</span>
-                                    <span>כך נראה עמוד השער של המפה הדיגיטלית (דוגמה להמחשה בלבד)</span>
+                                    <span>זהו עמוד השער בלבד • מתוך 5–6 עמודים עשירים בתוכן אישי</span>
                                 </div>
 
                                 <div class="relative mx-auto w-full max-w-[260px] sm:max-w-[290px] pt-1 pb-1 flex items-center justify-center">
                                     <div id="hero-real-doc-frame" class="w-full aspect-[3/4] rounded-xl bg-white border-2 border-gold/60 shadow-lg overflow-hidden relative">
-                                        <img id="hero-real-doc-img" src="mapat-neshama-pink.webp" alt="דוגמה להמחשה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב ורוד" class="w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300" onerror="handleDigitalPreviewImgError(this, 'hero')">
+                                        <img id="hero-real-doc-img" src="mapat-neshama-pink.webp" alt="עמוד השער מתוך מפת הנשמה הדיגיטלית בעיצוב ורוד" class="w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300" onerror="handleDigitalPreviewImgError(this, 'hero')">
                                         <div id="hero-real-doc-fallback" class="hidden w-full h-full p-5 flex flex-col justify-between text-center bg-[#FDF7F9]">
                                             <span class="text-xs font-bold text-[#8E2B50]">קוד הנשמה (שם לדוגמה)</span>
                                             <div>
@@ -697,8 +697,8 @@
                             </button>
                         </div>
 
-                        <span class="text-[11px] text-espressoLight bg-white px-3 py-1 rounded-full border border-sand">
-                            עמודי שער לדוגמה להמחשה בלבד • למבוגרים עיצוב משתנה ואלגנטי
+                        <span class="text-[11px] font-medium text-forest bg-white px-3.5 py-1 rounded-full border border-gold/35">
+                            ✦ מוצג עמוד השער בלבד מתוך 5–6 עמודים עשירים בתוכן • למבוגרים עיצוב משתנה ואלגנטי
                         </span>
                     </div>
                 </div>
@@ -1500,7 +1500,7 @@
                             <span class="mockup-fixed-xs font-serif text-xs font-bold block">סיפור הנשמה שלי</span>
                         </div>
 
-                        <span id="dig-real-photo-label" class="text-[11px] font-medium text-espressoLight">דוגמה להמחשה לעיצוב הוורוד • המפה שלך תותאם אישית לשם ולתאריך</span>
+                        <span id="dig-real-photo-label" class="text-[11px] font-semibold text-forest">מוצג עמוד השער בלבד מתוך 5–6 עמודים • המפה שלך תותאם אישית לשם ולתאריך</span>
                     </div>
 
                     <!-- C. PREMIUM ALBUM -->
@@ -2028,7 +2028,7 @@
                 card.className = 'mockup-lock relative blush-card rounded-2xl p-4 sm:p-6 shadow-sm border border-gold/40 transition-all duration-300';
                 if (docImg) {
                     docImg.src = 'mapat-neshama-pink.webp';
-                    docImg.alt = 'דוגמה להמחשה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב ורוד';
+                    docImg.alt = 'עמוד השער מתוך מפת הנשמה הדיגיטלית בעיצוב ורוד';
                     docImg.className = 'w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300';
                 }
             } else {
@@ -2037,7 +2037,7 @@
                 card.className = 'mockup-lock relative sky-card rounded-2xl p-4 sm:p-6 shadow-sm border border-gold/40 transition-all duration-300';
                 if (docImg) {
                     docImg.src = 'mapat-neshama-blue.webp';
-                    docImg.alt = 'דוגמה להמחשה לעמוד הראשון של מפת הנשמה הדיגיטלית בעיצוב כחול';
+                    docImg.alt = 'עמוד השער מתוך מפת הנשמה הדיגיטלית בעיצוב כחול';
                     docImg.className = 'w-full h-full object-contain bg-[#164A7A] transition-all duration-300';
                 }
             }
@@ -2293,11 +2293,11 @@
                         if (design === 'blue') {
                             realPhotoImg.src = 'mapat-neshama-blue.webp';
                             realPhotoImg.className = 'w-full h-full object-contain bg-[#164A7A] transition-all duration-300';
-                            if (realPhotoLabel) realPhotoLabel.textContent = 'דוגמה להמחשה לעיצוב הכחול • המפה שלך תותאם אישית לשם ולתאריך';
+                            if (realPhotoLabel) realPhotoLabel.textContent = 'מוצג עמוד השער בלבד (עיצוב כחול) מתוך 5–6 עמודים • המפה שלך תותאם אישית לשם ולתאריך';
                         } else {
                             realPhotoImg.src = 'mapat-neshama-pink.webp';
                             realPhotoImg.className = 'w-full h-full object-contain bg-[#FDF7F9] transition-all duration-300';
-                            if (realPhotoLabel) realPhotoLabel.textContent = 'דוגמה להמחשה לעיצוב הוורוד • המפה שלך תותאם אישית לשם ולתאריך';
+                            if (realPhotoLabel) realPhotoLabel.textContent = 'מוצג עמוד השער בלבד (עיצוב ורוד) מתוך 5–6 עמודים • המפה שלך תותאם אישית לשם ולתאריך';
                         }
                     }
                 }
