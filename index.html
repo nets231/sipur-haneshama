@@ -277,7 +277,7 @@
                 </div>
                 <div class="text-right min-w-0">
                     <span class="font-serif text-base sm:text-xl font-bold text-forest tracking-tight block leading-tight truncate">סיפור הנשמה שלי</span>
-                    <span class="text-[11px] sm:text-xs text-espressoLight font-medium tracking-wide block mt-0.5 truncate">נומרולוגיה <span class="text-gold">•</span> הכוונה <span class="text-gold">•</span> מזכרות</span>
+                    <span class="text-[11px] sm:text-xs text-espressoLight font-medium tracking-wide block mt-0.5 truncate">נומרולוגיה <span class="text-gold">•</span> הכוונה <span class="text-gold">•</span> מתנות אישיות</span>
                 </div>
             </a>
 
@@ -285,7 +285,7 @@
             <nav class="hidden md:flex items-center text-xs lg:text-sm font-medium text-espressoLight whitespace-nowrap">
                 <a href="#products" class="nav-link-underline px-3.5 py-1.5 rounded-full hover:bg-creamDark/70 hover:text-forest transition-colors">הקולקציה שלנו</a>
                 <span class="text-gold/75 select-none px-1">|</span>
-                <a href="#session-1on1" class="nav-link-underline px-3.5 py-1.5 rounded-full hover:bg-creamDark/70 hover:text-forest transition-colors">ייעוץ אישי 1:1</a>
+                <a href="#session-1on1" class="nav-link-underline px-3.5 py-1.5 rounded-full hover:bg-creamDark/70 hover:text-forest transition-colors">פגישה אישית 1:1</a>
                 <span class="text-gold/75 select-none px-1">|</span>
                 <a href="#authentic" class="nav-link-underline px-3.5 py-1.5 rounded-full hover:bg-creamDark/70 hover:text-forest transition-colors">הסיפור שלנו</a>
                 <span class="text-gold/75 select-none px-1">|</span>
@@ -331,7 +331,7 @@
 
                 <nav class="flex flex-col divide-y divide-sand/70 text-sm font-medium text-espresso">
                     <a href="#products" onclick="closeMobileMenu()" class="px-3 py-3.5 hover:bg-creamDark hover:text-forest transition-colors">הקולקציה שלנו</a>
-                    <a href="#session-1on1" onclick="closeMobileMenu()" class="px-3 py-3.5 hover:bg-creamDark hover:text-forest transition-colors">ייעוץ אישי 1:1</a>
+                    <a href="#session-1on1" onclick="closeMobileMenu()" class="px-3 py-3.5 hover:bg-creamDark hover:text-forest transition-colors">פגישה אישית 1:1</a>
                     <a href="#authentic" onclick="closeMobileMenu()" class="px-3 py-3.5 hover:bg-creamDark hover:text-forest transition-colors">הסיפור שלנו</a>
                     <a href="#how-it-works" onclick="closeMobileMenu()" class="px-3 py-3.5 hover:bg-creamDark hover:text-forest transition-colors">איך מזמינים?</a>
                     <a href="#story-video" onclick="closeMobileMenu()" class="px-3 py-3.5 hover:bg-creamDark hover:text-forest transition-colors">חוויות שנשארות איתך</a>
@@ -1179,14 +1179,14 @@
                     </div>
                     <div class="text-right">
                         <span class="font-serif text-xl font-bold text-forest block leading-tight">סיפור הנשמה שלי</span>
-                        <p class="text-xs text-espressoLight mt-0.5">נומרולוגיה <span class="text-gold">•</span> הכוונה <span class="text-gold">•</span> מזכרות אישיות</p>
+                        <p class="text-xs text-espressoLight mt-0.5">נומרולוגיה <span class="text-gold">•</span> הכוונה <span class="text-gold">•</span> מתנות אישיות</p>
                     </div>
                 </div>
 
                 <nav class="flex flex-wrap items-center justify-center gap-4 sm:gap-5 text-xs font-medium text-espressoLight whitespace-nowrap">
                     <a href="#products" class="hover:text-forest transition-colors">הקולקציה שלנו</a>
                     <span class="text-gold">•</span>
-                    <a href="#session-1on1" class="hover:text-forest transition-colors">ייעוץ אישי</a>
+                    <a href="#session-1on1" class="hover:text-forest transition-colors">פגישה אישית</a>
                     <span class="text-gold">•</span>
                     <a href="#authentic" class="hover:text-forest transition-colors">הסיפור שלנו</a>
                     <span class="text-gold">•</span>
@@ -1409,6 +1409,41 @@
                 </button>
                 <button type="button" onclick="closePaymentConfirmedModal()" class="w-full py-3.5 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/45 font-semibold text-xs sm:text-sm transition-colors">
                     חזרה לאתר
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Welcome Promo Popup: Personal 1:1 Session Special Limited-Time Offer -->
+    <div id="welcome-session-popup" class="hidden fixed inset-0 z-[65] bg-espresso/55 backdrop-blur-xs flex items-center justify-center p-4" onclick="closeWelcomeSessionPopup()">
+        <div class="bg-cream rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl border-2 border-gold/60 relative text-center space-y-4 overflow-hidden" onclick="event.stopPropagation()">
+            <button type="button" onclick="closeWelcomeSessionPopup()" aria-label="סגירת חלונית" title="סגירה" class="absolute top-3.5 left-3.5 w-9 h-9 rounded-full bg-creamDark hover:bg-forest hover:text-white border border-gold/35 flex items-center justify-center text-espresso font-bold transition-colors">✕</button>
+
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-gold/65 text-xs sm:text-sm font-bold text-forest shadow-xs mt-1">
+                <span class="text-gold">✦</span>
+                <span>הטבה מיוחדת לזמן מוגבל ✨</span>
+            </div>
+
+            <div class="w-14 h-14 mx-auto rounded-full bg-forest text-cream border-2 border-gold/70 flex items-center justify-center text-2xl shadow-xs">
+                🌿
+            </div>
+
+            <div class="space-y-2">
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso leading-tight">
+                    רוצה שנצלול יחד למפה שלך?
+                </h3>
+                <p class="text-xs sm:text-sm text-espressoLight leading-relaxed">
+                    לצד מפות הנשמה המעוצבות, אני מקיימת גם <strong>פגישות אישיות 1:1</strong> שבהן נכיר לעומק את הסיפור שמסתתר בשם ובתאריך הלידה שלך, נדייק צמתים חשובים ונעשה סדר בדרך קדימה – עכשיו <strong class="text-forest">במחיר מיוחד לזמן מוגבל</strong>.
+                </p>
+            </div>
+
+            <div class="pt-1 space-y-2.5">
+                <button type="button" onclick="closeWelcomeSessionPopup(); openWhatsappConsult('היי נטע! נכנסתי לאתר וראיתי את ההטבה לפגישה אישית 1:1 במחיר מיוחד לזמן מוגבל ✨ אשמח לשמוע פרטים')" class="editorial-btn w-full py-3.5 px-5 rounded-full bg-forest hover:bg-espresso text-cream border border-gold/50 font-semibold text-xs sm:text-sm inline-flex items-center justify-center gap-2 shadow-sm">
+                    <span>לפרטים ותיאום פגישה בוואטסאפ</span>
+                    <span>💬</span>
+                </button>
+                <button type="button" onclick="closeWelcomeSessionPopup()" class="block mx-auto text-xs text-espressoLight hover:text-espresso underline">
+                    להמשך הצצה במפות הנשמה
                 </button>
             </div>
         </div>
@@ -2737,6 +2772,26 @@
             if (modal) modal.classList.add('hidden');
         }
 
+        function initWelcomeSessionPopup() {
+            const urlParams = new URLSearchParams(window.location.search);
+            // Don't interrupt if user just returned from payment verification
+            if (urlParams.get('payment_status') || urlParams.get('order_id')) return;
+
+            // Show once per browser session so closing X is respected during navigation
+            if (sessionStorage.getItem('soulStory_welcomePopupDismissed') === '1') return;
+
+            setTimeout(() => {
+                const popup = document.getElementById('welcome-session-popup');
+                if (popup) popup.classList.remove('hidden');
+            }, 1800);
+        }
+
+        function closeWelcomeSessionPopup() {
+            const popup = document.getElementById('welcome-session-popup');
+            if (popup) popup.classList.add('hidden');
+            sessionStorage.setItem('soulStory_welcomePopupDismissed', '1');
+        }
+
         async function proceedToCreditCardCheckout() {
             if (!validateCheckoutForms(true)) return;
 
@@ -2906,6 +2961,7 @@
             checkConfirmedPaymentReturn();
             initEditorialScrollReveal();
             initStoryVideoPlayer();
+            initWelcomeSessionPopup();
         });
     </script>
 </body>
